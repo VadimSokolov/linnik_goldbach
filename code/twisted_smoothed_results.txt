@@ -1,0 +1,2 @@
+chi_-4: N=1e+02 psiT_chi=-0.735236; N=1e+03 psiT_chi=-0.766742; N=1e+04 psiT_chi=-0.749081; N=1e+05 psiT_chi=-0.818189; N=8e+05 psiT_chi=-0.733142  (target -L'/L(0) = -0.783189)
+chi_-3: N=1e+02 psiT_chi=-0.896435; N=1e+03 psiT_chi=-0.940801; N=1e+04 psiT_chi=-0.947990; N=1e+05 psiT_chi=-0.951885; N=8e+05 psiT_chi=-0.943631  (target -L'/L(0) = -0.948199)

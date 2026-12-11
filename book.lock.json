@@ -1,0 +1,1388 @@
+{
+ "edition": "1",
+ "pdf": {
+  "bytes": 3610800,
+  "file": "pdf/linnik_goldbach.pdf",
+  "pages": 383,
+  "parts": [
+   {
+    "first_page": "i",
+    "key": "",
+    "last_page": "xii",
+    "pages": 12,
+    "title": "Front matter"
+   },
+   {
+    "first_page": "2",
+    "key": "1",
+    "last_page": "7",
+    "pages": 6,
+    "title": "Chapter 1. Introduction"
+   },
+   {
+    "first_page": "8",
+    "key": "2",
+    "last_page": "17",
+    "pages": 10,
+    "title": "Chapter 2. The Thorin Programme"
+   },
+   {
+    "first_page": "18",
+    "key": "3",
+    "last_page": "30",
+    "pages": 13,
+    "title": "Chapter 3. Linnik's Arithmetic of Zeros and Powers of Two"
+   },
+   {
+    "first_page": "31",
+    "key": "4",
+    "last_page": "39",
+    "pages": 9,
+    "title": "Chapter 4. The Circle Method, Measured"
+   },
+   {
+    "first_page": "40",
+    "key": "5",
+    "last_page": "47",
+    "pages": 8,
+    "title": "Chapter 5. Hilbert, Waring and Linnik's Elementary Method"
+   },
+   {
+    "first_page": "48",
+    "key": "6",
+    "last_page": "54",
+    "pages": 7,
+    "title": "Chapter 6. A Small Prime, Dispersion and Parity"
+   },
+   {
+    "first_page": "56",
+    "key": "7",
+    "last_page": "68",
+    "pages": 13,
+    "title": "Chapter 7. Linnik's Arithmetic of Probability Laws and $\\Xi $"
+   },
+   {
+    "first_page": "69",
+    "key": "8",
+    "last_page": "103",
+    "pages": 35,
+    "title": "Chapter 8. Latent Structures for $\\Xi $ and Zeta"
+   },
+   {
+    "first_page": "104",
+    "key": "9",
+    "last_page": "109",
+    "pages": 6,
+    "title": "Chapter 9. An Off Line Zero, Seen Twice"
+   },
+   {
+    "first_page": "110",
+    "key": "10",
+    "last_page": "124",
+    "pages": 15,
+    "title": "Chapter 10. Number Fields and Families of $L$ Functions"
+   },
+   {
+    "first_page": "125",
+    "key": "11",
+    "last_page": "135",
+    "pages": 11,
+    "title": "Chapter 11. Heath Brown's Method for Linnik's Constant"
+   },
+   {
+    "first_page": "137",
+    "key": "12",
+    "last_page": "152",
+    "pages": 16,
+    "title": "Chapter 12. Zeros in the Goldbach Count"
+   },
+   {
+    "first_page": "153",
+    "key": "13",
+    "last_page": "160",
+    "pages": 8,
+    "title": "Chapter 13. Goldbach in Arithmetic Progressions"
+   },
+   {
+    "first_page": "161",
+    "key": "14",
+    "last_page": "178",
+    "pages": 18,
+    "title": "Chapter 14. Three Primes in Thorin Form"
+   },
+   {
+    "first_page": "179",
+    "key": "15",
+    "last_page": "186",
+    "pages": 8,
+    "title": "Chapter 15. Mean Squares of Goldbach Counts"
+   },
+   {
+    "first_page": "187",
+    "key": "16",
+    "last_page": "193",
+    "pages": 7,
+    "title": "Chapter 16. Goldbach over $\\PazoBB F_2[t]$, Where RH Is a Theorem"
+   },
+   {
+    "first_page": "195",
+    "key": "17",
+    "last_page": "206",
+    "pages": 12,
+    "title": "Chapter 17. Alpöge's GRH and the Linnik Constant"
+   },
+   {
+    "first_page": "207",
+    "key": "18",
+    "last_page": "240",
+    "pages": 34,
+    "title": "Chapter 18. The Chain to RH and the Alpöge Architecture"
+   },
+   {
+    "first_page": "241",
+    "key": "19",
+    "last_page": "265",
+    "pages": 25,
+    "title": "Chapter 19. The Problem after 2026: Overview, Questions and Progress"
+   },
+   {
+    "first_page": "266",
+    "key": "20",
+    "last_page": "292",
+    "pages": 27,
+    "title": "Chapter 20. The Linnik Goldbach Problem after the Dirichlet GRH"
+   },
+   {
+    "first_page": "293",
+    "key": "21",
+    "last_page": "305",
+    "pages": 13,
+    "title": "Chapter 21. The Twisted Chebyshev Inequality and Linnik's Problems"
+   },
+   {
+    "first_page": "306",
+    "key": "22",
+    "last_page": "316",
+    "pages": 11,
+    "title": "Chapter 22. From Six Powers towards Goldbach: a Non Concentration Conjecture"
+   },
+   {
+    "first_page": "317",
+    "key": "23",
+    "last_page": "333",
+    "pages": 17,
+    "title": "Chapter 23. Progress and Open Problems"
+   },
+   {
+    "first_page": "334",
+    "key": "24",
+    "last_page": "340",
+    "pages": 7,
+    "title": "Chapter 24. Possible Paths to Goldbach"
+   },
+   {
+    "first_page": "341",
+    "key": "A",
+    "last_page": "346",
+    "pages": 6,
+    "title": "Appendix A. Computations"
+   },
+   {
+    "first_page": "347",
+    "key": "B",
+    "last_page": "349",
+    "pages": 3,
+    "title": "Appendix B. Notation and Constants"
+   },
+   {
+    "first_page": "350",
+    "key": "C",
+    "last_page": "354",
+    "pages": 5,
+    "title": "Appendix C. Further Reading and Chronology"
+   },
+   {
+    "first_page": "355",
+    "key": "D",
+    "last_page": "362",
+    "pages": 8,
+    "title": "Appendix D. Index of Open Problems"
+   },
+   {
+    "first_page": "363",
+    "key": "",
+    "last_page": "371",
+    "pages": 9,
+    "title": "Bibliography"
+   }
+  ],
+  "sha256": "632926c1e3116414819e0728554ea847d86b889a6b759740c0b17b7b04bdc39e"
+ },
+ "results": {
+  "adding_one_zero_criterion": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "fd1a70c5123c",
+   "label": "thm:addzero",
+   "number": "7.14",
+   "page": "66",
+   "printed": "Theorem 7.14",
+   "verified_fingerprint": "fd1a70c5123c",
+   "verified_on": "2026-12-10"
+  },
+  "balance_of_smoothed_goldbach_counts": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "1dc9b6758a29",
+   "label": "thm:balance",
+   "number": "13.2",
+   "page": "156",
+   "printed": "Theorem 13.2",
+   "verified_fingerprint": "1dc9b6758a29",
+   "verified_on": "2026-12-10"
+  },
+  "chebyshev_statistic_of_xi": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "6bb616d212d7",
+   "label": "lat:thm:xi",
+   "number": "8.13",
+   "page": "79",
+   "printed": "Theorem 8.13",
+   "verified_fingerprint": "6bb616d212d7",
+   "verified_on": "2026-12-10"
+  },
+  "completed_criterion_numerical_ten_characters": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "81aec76a0496",
+   "label": "v:prop:tcompleted",
+   "number": "21.10",
+   "page": "301",
+   "printed": "Proposition 21.10",
+   "verified_fingerprint": "81aec76a0496",
+   "verified_on": "2026-12-10"
+  },
+  "complex_gamma_weights_for_xi": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "e7e62f02a7e0",
+   "label": "lxi:prop:weights",
+   "number": "8.25",
+   "page": "98",
+   "printed": "Proposition 8.25",
+   "verified_fingerprint": "e7e62f02a7e0",
+   "verified_on": "2026-12-10"
+  },
+  "counting_off_axis_thorin_atoms": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "d87d43c1ed13",
+   "label": "prop:count",
+   "number": "9.5",
+   "page": "107",
+   "printed": "Proposition 9.5",
+   "verified_fingerprint": "d87d43c1ed13",
+   "verified_on": "2026-12-10"
+  },
+  "density_and_tail_of_x_rh": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "749a1e62f4a1",
+   "label": "prop:xrhdensity",
+   "number": "2.7",
+   "page": "14",
+   "printed": "Proposition 2.7",
+   "verified_fingerprint": "749a1e62f4a1",
+   "verified_on": "2026-12-10"
+  },
+  "dyadic_bias_series_positive_terms": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "26ba6910ef0c",
+   "label": "v:prop:Aseries",
+   "number": "19.10",
+   "page": "259",
+   "printed": "Proposition 19.10",
+   "verified_fingerprint": "26ba6910ef0c",
+   "verified_on": "2026-12-10"
+  },
+  "dyadic_pressure_downward_not_bernstein": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "91dbd96a02eb",
+   "label": "v:prop:down",
+   "number": "19.13",
+   "page": "263",
+   "printed": "Proposition 19.13",
+   "verified_fingerprint": "91dbd96a02eb",
+   "verified_on": "2026-12-10"
+  },
+  "dyadic_pressure_not_infinitely_divisible": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "240d73fccaa8",
+   "label": "v:prop:twosided",
+   "number": "19.11",
+   "page": "263",
+   "printed": "Proposition 19.11",
+   "verified_fingerprint": "240d73fccaa8",
+   "verified_on": "2026-12-10"
+  },
+  "dyadic_pressure_upward_not_bernstein": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "7f924c82283f",
+   "label": "v:prop:up",
+   "number": "19.12",
+   "page": "263",
+   "printed": "Proposition 19.12",
+   "verified_fingerprint": "7f924c82283f",
+   "verified_on": "2026-12-10"
+  },
+  "dyadic_transfer_operator_bessel_matrix": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "355239e77e85",
+   "label": "v:prop:matrix",
+   "number": "19.8",
+   "page": "256",
+   "printed": "Proposition 19.8",
+   "verified_fingerprint": "355239e77e85",
+   "verified_on": "2026-12-10"
+  },
+  "every_even_two_primes_and_log_log_powers_of_two": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "fbd2ad063e5f",
+   "label": "v:prop:ncall",
+   "number": "22.8",
+   "page": "315",
+   "printed": "Proposition 22.8",
+   "verified_fingerprint": "fbd2ad063e5f",
+   "verified_on": "2026-12-10"
+  },
+  "exact_lacunary_exponent": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "c670b1765539",
+   "label": "thm:pressure",
+   "number": "3.9",
+   "page": "26",
+   "printed": "Theorem 3.9",
+   "verified_fingerprint": "c670b1765539",
+   "verified_on": "2026-12-10"
+  },
+  "exchange_rate_depth_for_half_plane": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "aa5bd0463c84",
+   "label": "v:thm:trate",
+   "number": "21.6",
+   "page": "297",
+   "printed": "Theorem 21.6",
+   "verified_fingerprint": "aa5bd0463c84",
+   "verified_on": "2026-12-10"
+  },
+  "ff_exponential_sums_at_rationals": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "181f25bea31a",
+   "label": "prop:ffmajor",
+   "number": "16.2",
+   "page": "190",
+   "printed": "Proposition 16.2",
+   "verified_fingerprint": "181f25bea31a",
+   "verified_on": "2026-12-10"
+  },
+  "ff_goldbach_computation": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "9ef26ea55dad",
+   "label": "prop:ffcomp",
+   "number": "16.1",
+   "page": "189",
+   "printed": "Proposition 16.1",
+   "verified_fingerprint": "9ef26ea55dad",
+   "verified_on": "2026-12-10"
+  },
+  "folded_systems_finitely_many_real_zeros": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "1f240efc3bd1",
+   "label": "lxi:prop:foldfinite",
+   "number": "8.24",
+   "page": "97",
+   "printed": "Proposition 8.24",
+   "verified_fingerprint": "1f240efc3bd1",
+   "verified_on": "2026-12-10"
+  },
+  "folded_systems_for_xi": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "4016b94e4b5c",
+   "label": "lxi:prop:fold",
+   "number": "8.23",
+   "page": "95",
+   "printed": "Proposition 8.23",
+   "verified_fingerprint": "4016b94e4b5c",
+   "verified_on": "2026-12-10"
+  },
+  "fourth_moment_implies_non_concentration": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "b5a049d0858b",
+   "label": "v:thm:ncfourth",
+   "number": "22.3",
+   "page": "310",
+   "printed": "Theorem 22.3",
+   "verified_fingerprint": "b5a049d0858b",
+   "verified_on": "2026-12-10"
+  },
+  "frobenius_divisibility_forces_growth": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "2e58a4c00832",
+   "label": "v:thm:tforce",
+   "number": "21.2",
+   "page": "294",
+   "printed": "Theorem 21.2",
+   "verified_fingerprint": "2e58a4c00832",
+   "verified_on": "2026-12-10"
+  },
+  "gamma_components_of_a_ggc": {
+   "environment": "lemma",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "da2dde1399a2",
+   "label": "lem:gammacomp",
+   "number": "7.6",
+   "page": "59",
+   "printed": "Lemma 7.6",
+   "verified_fingerprint": "da2dde1399a2",
+   "verified_on": "2026-12-10"
+  },
+  "ggc_outside_i0": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "a04f3557a7ca",
+   "label": "thm:notI0",
+   "number": "7.7",
+   "page": "60",
+   "printed": "Theorem 7.7",
+   "verified_fingerprint": "a04f3557a7ca",
+   "verified_on": "2026-12-10"
+  },
+  "goldbach_average_zero_sum_thorin_functional": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "c572f4463727",
+   "label": "prop:goldthorin",
+   "number": "12.3",
+   "page": "137",
+   "printed": "Proposition 12.3",
+   "verified_fingerprint": "c572f4463727",
+   "verified_on": "2026-12-10"
+  },
+  "goldbach_averages_measure_depth": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "d4690d268b8c",
+   "label": "thm:gradedk",
+   "number": "20.20",
+   "page": "289",
+   "printed": "Theorem 20.20",
+   "verified_fingerprint": "d4690d268b8c",
+   "verified_on": "2026-12-10"
+  },
+  "goldbach_endpoint_term": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "bdcc1bac367f",
+   "label": "prop:endpoint",
+   "number": "12.6",
+   "page": "140",
+   "printed": "Proposition 12.6",
+   "verified_fingerprint": "bdcc1bac367f",
+   "verified_on": "2026-12-10"
+  },
+  "goldbach_pointwise_criterion": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "4e9def06d21e",
+   "label": "prop:pointwise",
+   "number": "12.8",
+   "page": "142",
+   "printed": "Proposition 12.8",
+   "verified_fingerprint": "4e9def06d21e",
+   "verified_on": "2026-12-10"
+  },
+  "grh_iff_thorin_property_cyclotomic": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "8d8b5a9ce18a",
+   "label": "thm:GRH",
+   "number": "10.11",
+   "page": "113",
+   "printed": "Theorem 10.11",
+   "verified_fingerprint": "8d8b5a9ce18a",
+   "verified_on": "2026-12-10"
+  },
+  "grh_in_thorin_coordinates": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "f9c4c625b8d5",
+   "label": "thm:C",
+   "number": "10.3",
+   "page": "111",
+   "printed": "Theorem 10.3",
+   "verified_fingerprint": "f9c4c625b8d5",
+   "verified_on": "2026-12-10"
+  },
+  "inert_constant_mertens_for_inert_primes": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "de2390f93fe9",
+   "label": "v:prop:tCK",
+   "number": "21.1",
+   "page": "294",
+   "printed": "Proposition 21.1",
+   "verified_fingerprint": "de2390f93fe9",
+   "verified_on": "2026-12-10"
+  },
+  "k7_threshold_minor_arc_exponent": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "8dd941b3afcf",
+   "label": "v:prop:sigstar",
+   "number": "19.9",
+   "page": "258",
+   "printed": "Proposition 19.9",
+   "verified_fingerprint": "8dd941b3afcf",
+   "verified_on": "2026-12-10"
+  },
+  "k_prime_count_equivalent_to_rh": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "97be34a435d5",
+   "label": "thm:laplacek",
+   "number": "14.4",
+   "page": "166",
+   "printed": "Theorem 14.4",
+   "verified_fingerprint": "97be34a435d5",
+   "verified_on": "2026-12-10"
+  },
+  "lacunary_pressure_doubling_map": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "37d0cbb94bae",
+   "label": "prop:pressure",
+   "number": "3.8",
+   "page": "26",
+   "printed": "Proposition 3.8",
+   "verified_fingerprint": "37d0cbb94bae",
+   "verified_on": "2026-12-10"
+  },
+  "laguerre_margin_thorin_functional": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "d1eaa0b26f14",
+   "label": "prop:margin",
+   "number": "9.6",
+   "page": "108",
+   "printed": "Proposition 9.6",
+   "verified_fingerprint": "d1eaa0b26f14",
+   "verified_on": "2026-12-10"
+  },
+  "landau_bernstein_criterion": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "867655f78759",
+   "label": "A:prop:bernstein",
+   "number": "18.12",
+   "page": "225",
+   "printed": "Proposition 18.12",
+   "verified_fingerprint": "867655f78759",
+   "verified_on": "2026-12-10"
+  },
+  "landau_type_criterion_dedekind": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "2dafaf579866",
+   "label": "prop:landau",
+   "number": "10.9",
+   "page": "113",
+   "printed": "Proposition 10.9",
+   "verified_fingerprint": "2dafaf579866",
+   "verified_on": "2026-12-10"
+  },
+  "laplace_form_of_the_remainder": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "22a36bb1bcb8",
+   "label": "v:prop:laplace",
+   "number": "20.3",
+   "page": "269",
+   "printed": "Proposition 20.3",
+   "verified_fingerprint": "22a36bb1bcb8",
+   "verified_on": "2026-12-10"
+  },
+  "law_of_the_chebyshev_statistic": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "527ee6a70c38",
+   "label": "lat:thm:law",
+   "number": "8.14",
+   "page": "80",
+   "printed": "Theorem 8.14",
+   "verified_fingerprint": "527ee6a70c38",
+   "verified_on": "2026-12-10"
+  },
+  "leakage_control": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "140bd56956a2",
+   "label": "A:thm:leak",
+   "number": "18.31",
+   "page": "238",
+   "printed": "Theorem 18.31",
+   "verified_fingerprint": "140bd56956a2",
+   "verified_on": "2026-12-10"
+  },
+  "leakage_for_positive_families": {
+   "environment": "problem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "ca699236a760",
+   "label": "A:prob:family",
+   "number": "18.21",
+   "page": "231",
+   "printed": "Open Problem 18.21",
+   "verified_fingerprint": "ca699236a760",
+   "verified_on": "2026-12-10"
+  },
+  "ledger_inequality_on_real_numbers": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "ea578f7a5fee",
+   "label": "chn:thm:ledger",
+   "number": "18.5",
+   "page": "215",
+   "printed": "Theorem 18.5",
+   "verified_fingerprint": "ea578f7a5fee",
+   "verified_on": "2026-12-10"
+  },
+  "lee_and_yang_is_thorin": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "c8d45f4c6371",
+   "label": "lxi:thm:lythorin",
+   "number": "8.19",
+   "page": "91",
+   "printed": "Theorem 8.19",
+   "verified_fingerprint": "c8d45f4c6371",
+   "verified_on": "2026-12-10"
+  },
+  "levy_decomposition_dedekind_signed": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "dbfd5f8834bb",
+   "label": "prop:levy",
+   "number": "10.7",
+   "page": "112",
+   "printed": "Proposition 10.7",
+   "verified_fingerprint": "dbfd5f8834bb",
+   "verified_on": "2026-12-10"
+  },
+  "limit_criterion_near_critical_line": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "a70431fa568f",
+   "label": "v:prop:tlimit",
+   "number": "21.11",
+   "page": "302",
+   "printed": "Proposition 21.11",
+   "verified_fingerprint": "a70431fa568f",
+   "verified_on": "2026-12-10"
+  },
+  "linnik_budget_floor_k3": {
+   "environment": "corollary",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "a2af9775b85d",
+   "label": "cor:Kfloor",
+   "number": "3.6",
+   "page": "24",
+   "printed": "Corollary 3.6",
+   "verified_fingerprint": "a2af9775b85d",
+   "verified_on": "2026-12-10"
+  },
+  "linnik_budget_proposition": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "b41aad1877c4",
+   "label": "prop:budget",
+   "number": "3.5",
+   "page": "24",
+   "printed": "Proposition 3.5",
+   "verified_fingerprint": "b41aad1877c4",
+   "verified_on": "2026-12-10"
+  },
+  "linnik_exponent_seven_thirds_half_plane": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "9c7e11fbffb8",
+   "label": "prop:ell73",
+   "number": "11.2",
+   "page": "128",
+   "printed": "Proposition 11.2",
+   "verified_fingerprint": "9c7e11fbffb8",
+   "verified_on": "2026-12-10"
+  },
+  "linnik_problems_graded_by_zero_free_half_plane": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "c78f7416f1c3",
+   "label": "v:prop:tladder",
+   "number": "21.8",
+   "page": "298",
+   "printed": "Proposition 21.8",
+   "verified_fingerprint": "c78f7416f1c3",
+   "verified_on": "2026-12-10"
+  },
+  "linnik_type_input_prime_in_progression": {
+   "environment": "lemma",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "00a7dbc0242f",
+   "label": "v:lem:linniktype",
+   "number": "20.8",
+   "page": "272",
+   "printed": "Lemma 20.8",
+   "verified_fingerprint": "00a7dbc0242f",
+   "verified_on": "2026-12-10"
+  },
+  "localized_landau_zeta_thorin_form": {
+   "environment": "corollary",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "cc1f2d7d826d",
+   "label": "A:cor:landau",
+   "number": "18.32",
+   "page": "238",
+   "printed": "Corollary 18.32",
+   "verified_fingerprint": "cc1f2d7d826d",
+   "verified_on": "2026-12-10"
+  },
+  "mean_slope_inequality_as_tail_bound": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "9c5fc70d7efc",
+   "label": "chn:prop:tail",
+   "number": "18.6",
+   "page": "216",
+   "printed": "Proposition 18.6",
+   "verified_fingerprint": "9c5fc70d7efc",
+   "verified_on": "2026-12-10"
+  },
+  "mean_square_law": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "08d87f8ddf53",
+   "label": "thm:meansquare",
+   "number": "15.2",
+   "page": "179",
+   "printed": "Theorem 15.2",
+   "verified_fingerprint": "08d87f8ddf53",
+   "verified_on": "2026-12-10"
+  },
+  "no_covering_obstruction_two_primes": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "41a2aeec5f64",
+   "label": "prop:nocover",
+   "number": "4.4",
+   "page": "37",
+   "printed": "Proposition 4.4",
+   "verified_fingerprint": "41a2aeec5f64",
+   "verified_on": "2026-12-10"
+  },
+  "non_concentration_conjecture": {
+   "environment": "conjecture",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "f6273423553c",
+   "label": "v:conj:nc",
+   "number": "22.1",
+   "page": "307",
+   "printed": "Conjecture 22.1",
+   "verified_fingerprint": "f6273423553c",
+   "verified_on": "2026-12-10"
+  },
+  "non_concentration_gives_three_powers_of_two": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "dd43de502eb4",
+   "label": "v:thm:ncK3",
+   "number": "22.2",
+   "page": "308",
+   "printed": "Theorem 22.2",
+   "verified_fingerprint": "dd43de502eb4",
+   "verified_on": "2026-12-10"
+  },
+  "one_sided_criterion_on_windows": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "079656fd6686",
+   "label": "chn:thm:link1",
+   "number": "18.1",
+   "page": "208",
+   "printed": "Theorem 18.1",
+   "verified_fingerprint": "079656fd6686",
+   "verified_on": "2026-12-10"
+  },
+  "one_sided_smoothed_goldbach_criterion": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "cbc27bd4d076",
+   "label": "thm:onesided",
+   "number": "12.11",
+   "page": "148",
+   "printed": "Theorem 12.11",
+   "verified_fingerprint": "cbc27bd4d076",
+   "verified_on": "2026-12-10"
+  },
+  "period_cancels_in_twisted_chebyshev": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "dfa9350bd3f6",
+   "label": "v:prop:tgap",
+   "number": "21.3",
+   "page": "295",
+   "printed": "Proposition 21.3",
+   "verified_fingerprint": "dfa9350bd3f6",
+   "verified_on": "2026-12-10"
+  },
+  "polya_components_entire_order_one": {
+   "environment": "lemma",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "2a101db68cf5",
+   "label": "lem:polyaorder",
+   "number": "7.12",
+   "page": "64",
+   "printed": "Lemma 7.12",
+   "verified_fingerprint": "2a101db68cf5",
+   "verified_on": "2026-12-10"
+  },
+  "polya_cumulants_alternate_in_sign": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "e1bfdac642b1",
+   "label": "lxi:thm:cumulants",
+   "number": "8.20",
+   "page": "91",
+   "printed": "Theorem 8.20",
+   "verified_fingerprint": "e1bfdac642b1",
+   "verified_on": "2026-12-10"
+  },
+  "polya_law_components_as_zero_splittings": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "e4c1222ab8e5",
+   "label": "prop:polyacomp",
+   "number": "7.11",
+   "page": "63",
+   "printed": "Proposition 7.11",
+   "verified_fingerprint": "e4c1222ab8e5",
+   "verified_on": "2026-12-10"
+  },
+  "polya_law_no_infinitely_divisible_component": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "1fdbe1c24ff4",
+   "label": "thm:polyanoID",
+   "number": "7.13",
+   "page": "65",
+   "printed": "Theorem 7.13",
+   "verified_fingerprint": "1fdbe1c24ff4",
+   "verified_on": "2026-12-10"
+  },
+  "positivity_along_the_cauchy_flow": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "159839008db8",
+   "label": "lat:thm:cauchyflow",
+   "number": "8.16",
+   "page": "82",
+   "printed": "Theorem 8.16",
+   "verified_fingerprint": "159839008db8",
+   "verified_on": "2026-12-10"
+  },
+  "positivity_forces_early_non_inert_prime": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "e0b54be71783",
+   "label": "v:prop:tinert",
+   "number": "21.9",
+   "page": "300",
+   "printed": "Proposition 21.9",
+   "verified_fingerprint": "e0b54be71783",
+   "verified_on": "2026-12-10"
+  },
+  "prime_pair_identity_on_dyadic_shifts": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "d8cb0da15ecc",
+   "label": "v:prop:ncpairs",
+   "number": "22.5",
+   "page": "311",
+   "printed": "Proposition 22.5",
+   "verified_fingerprint": "d8cb0da15ecc",
+   "verified_on": "2026-12-10"
+  },
+  "pringsheim_as_finite_field_landau": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "6792f3535942",
+   "label": "A:prop:pring",
+   "number": "18.14",
+   "page": "229",
+   "printed": "Proposition 18.14",
+   "verified_fingerprint": "6792f3535942",
+   "verified_on": "2026-12-10"
+  },
+  "ramp_band_under_rh": {
+   "environment": "corollary",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "0e1d60d1b888",
+   "label": "A:cor:band",
+   "number": "18.9",
+   "page": "223",
+   "printed": "Corollary 18.9",
+   "verified_fingerprint": "0e1d60d1b888",
+   "verified_on": "2026-12-10"
+  },
+  "ramp_constant_is_stieltjes_transform": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "6fa336b8c51c",
+   "label": "A:prop:stieltjes",
+   "number": "18.8",
+   "page": "223",
+   "printed": "Proposition 18.8",
+   "verified_fingerprint": "6fa336b8c51c",
+   "verified_on": "2026-12-10"
+  },
+  "ramp_mean_square_under_rh": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "e10fd97a17ec",
+   "label": "A:prop:ms",
+   "number": "18.10",
+   "page": "223",
+   "printed": "Proposition 18.10",
+   "verified_fingerprint": "e10fd97a17ec",
+   "verified_on": "2026-12-10"
+  },
+  "reciprocal_law_near_positivity": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "e90928e3ca4c",
+   "label": "thm:nearpos",
+   "number": "9.2",
+   "page": "104",
+   "printed": "Theorem 9.2",
+   "verified_fingerprint": "e90928e3ca4c",
+   "verified_on": "2026-12-10"
+  },
+  "reduction_to_gamma_laws": {
+   "environment": "corollary",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "5f14ed7b0852",
+   "label": "cor:mstar",
+   "number": "7.8",
+   "page": "60",
+   "printed": "Corollary 7.8",
+   "verified_fingerprint": "5f14ed7b0852",
+   "verified_on": "2026-12-10"
+  },
+  "romanoff_bound_true_constants": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "df388cf3271e",
+   "label": "prop:romanoffcs",
+   "number": "4.3",
+   "page": "36",
+   "printed": "Proposition 4.3",
+   "verified_fingerprint": "df388cf3271e",
+   "verified_on": "2026-12-10"
+  },
+  "short_window_geometric_goldbach_set": {
+   "environment": "problem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "f9d1ffdc3791",
+   "label": "prob:short",
+   "number": "23.7",
+   "page": "323",
+   "printed": "Open Problem 23.7",
+   "verified_fingerprint": "f9d1ffdc3791",
+   "verified_on": "2026-12-10"
+  },
+  "sign_rule_one_sided_bounds": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "77a0cda3e8f9",
+   "label": "prop:sign",
+   "number": "12.4",
+   "page": "138",
+   "printed": "Proposition 12.4",
+   "verified_fingerprint": "77a0cda3e8f9",
+   "verified_on": "2026-12-10"
+  },
+  "signed_landau_lemma": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "bfe33e4494be",
+   "label": "v:thm:signedlandau",
+   "number": "20.4",
+   "page": "269",
+   "printed": "Theorem 20.4",
+   "verified_fingerprint": "bfe33e4494be",
+   "verified_on": "2026-12-10"
+  },
+  "signed_pair_law": {
+   "environment": "lemma",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "aebfce861134",
+   "label": "lem:pair",
+   "number": "9.1",
+   "page": "104",
+   "printed": "Lemma 9.1",
+   "verified_fingerprint": "aebfce861134",
+   "verified_on": "2026-12-10"
+  },
+  "square_root_scale_is_sharp": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "f96ac41dc699",
+   "label": "v:prop:sharpR",
+   "number": "20.5",
+   "page": "270",
+   "printed": "Proposition 20.5",
+   "verified_fingerprint": "f96ac41dc699",
+   "verified_on": "2026-12-10"
+  },
+  "stability_of_the_chebyshev_motion": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "f1915e3ae1f9",
+   "label": "lat:thm:stable",
+   "number": "8.17",
+   "page": "83",
+   "printed": "Theorem 8.17",
+   "verified_fingerprint": "f1915e3ae1f9",
+   "verified_on": "2026-12-10"
+  },
+  "ternary_count_equivalent_to_rh": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "88ff616c944e",
+   "label": "thm:ternaryequiv",
+   "number": "14.3",
+   "page": "165",
+   "printed": "Theorem 14.3",
+   "verified_fingerprint": "88ff616c944e",
+   "verified_on": "2026-12-10"
+  },
+  "ternary_decomposition": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "a43afac98a37",
+   "label": "prop:ternarydecomp",
+   "number": "14.1",
+   "page": "162",
+   "printed": "Proposition 14.1",
+   "verified_fingerprint": "a43afac98a37",
+   "verified_on": "2026-12-10"
+  },
+  "ternary_fujii_formula": {
+   "environment": "corollary",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "70aa97b00c8e",
+   "label": "cor:ternaryfujii",
+   "number": "14.2",
+   "page": "162",
+   "printed": "Corollary 14.2",
+   "verified_fingerprint": "70aa97b00c8e",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_base_point_one_half": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "9c0dd12cc767",
+   "label": "thm:B",
+   "number": "10.4",
+   "page": "111",
+   "printed": "Theorem 10.4",
+   "verified_fingerprint": "9c0dd12cc767",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_base_point_three_halves": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "24a6319a5e97",
+   "label": "thm:A",
+   "number": "10.2",
+   "page": "111",
+   "printed": "Theorem 10.2",
+   "verified_fingerprint": "24a6319a5e97",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_cone": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "d9438dfa6064",
+   "label": "prop:cone",
+   "number": "9.3",
+   "page": "107",
+   "printed": "Proposition 9.3",
+   "verified_fingerprint": "d9438dfa6064",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_deuring_heilbronn": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "cfca1324f1e2",
+   "label": "prop:thorinDH",
+   "number": "9.4",
+   "page": "107",
+   "printed": "Proposition 9.4",
+   "verified_fingerprint": "cfca1324f1e2",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_margin_unconditional_background_bound": {
+   "environment": "problem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "372e6a71e4e4",
+   "label": "prob:background",
+   "number": "23.3",
+   "page": "322",
+   "printed": "Open Problem 23.3",
+   "verified_fingerprint": "372e6a71e4e4",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_positivity_equivalent_to_rh": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "2384326c7730",
+   "label": "v:thm:thorinRH",
+   "number": "20.17",
+   "page": "281",
+   "printed": "Theorem 20.17",
+   "verified_fingerprint": "2384326c7730",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_positivity_fails_for_dirichlet_l": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "2a59c2998206",
+   "label": "v:prop:chowla",
+   "number": "20.19",
+   "page": "282",
+   "printed": "Proposition 20.19",
+   "verified_fingerprint": "2a59c2998206",
+   "verified_on": "2026-12-10"
+  },
+  "thorin_transport": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "88ac4c7d2b41",
+   "label": "prop:transport",
+   "number": "2.2",
+   "page": "9",
+   "printed": "Proposition 2.2",
+   "verified_fingerprint": "88ac4c7d2b41",
+   "verified_on": "2026-12-10"
+  },
+  "truncated_systems_for_xi": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "6e0c776b00c3",
+   "label": "lxi:prop:trunc",
+   "number": "8.22",
+   "page": "93",
+   "printed": "Proposition 8.22",
+   "verified_fingerprint": "6e0c776b00c3",
+   "verified_on": "2026-12-10"
+  },
+  "twisted_chebyshev_depth_m": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "7908785d35c0",
+   "label": "v:thm:ttcm",
+   "number": "21.5",
+   "page": "297",
+   "printed": "Theorem 21.5",
+   "verified_fingerprint": "7908785d35c0",
+   "verified_on": "2026-12-10"
+  },
+  "twisted_chebyshev_dyadic_level": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "19104d3bd674",
+   "label": "v:thm:tsharp",
+   "number": "21.4",
+   "page": "295",
+   "printed": "Theorem 21.4",
+   "verified_fingerprint": "19104d3bd674",
+   "verified_on": "2026-12-10"
+  },
+  "twisted_goldbach_decomposition": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "99f096bae2b3",
+   "label": "prop:twist",
+   "number": "13.1",
+   "page": "153",
+   "printed": "Proposition 13.1",
+   "verified_fingerprint": "99f096bae2b3",
+   "verified_on": "2026-12-10"
+  },
+  "two_powers_minor_arc_problem": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "f79e76072b8b",
+   "label": "prop:K2",
+   "number": "3.7",
+   "page": "24",
+   "printed": "Proposition 3.7",
+   "verified_fingerprint": "f79e76072b8b",
+   "verified_on": "2026-12-10"
+  },
+  "two_powers_of_two_from_average_pair_constant": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "3caa61bbb604",
+   "label": "v:prop:nckappa",
+   "number": "22.7",
+   "page": "312",
+   "printed": "Proposition 22.7",
+   "verified_fingerprint": "3caa61bbb604",
+   "verified_on": "2026-12-10"
+  },
+  "two_primes_and_six_powers_of_two": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "572f4762e88f",
+   "label": "v:thm:K6",
+   "number": "20.7",
+   "page": "271",
+   "printed": "Theorem 20.7",
+   "verified_fingerprint": "572f4762e88f",
+   "verified_on": "2026-12-10"
+  },
+  "two_sin_squared_lemma": {
+   "environment": "lemma",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "cade5ee53e26",
+   "label": "lem:2sin2",
+   "number": "2.1",
+   "page": "8",
+   "printed": "Lemma 2.1",
+   "verified_fingerprint": "cade5ee53e26",
+   "verified_on": "2026-12-10"
+  },
+  "windowed_density_recovers_zero_atoms": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "c4dfcfb51a99",
+   "label": "A:thm:recovery",
+   "number": "18.28",
+   "page": "235",
+   "printed": "Theorem 18.28",
+   "verified_fingerprint": "c4dfcfb51a99",
+   "verified_on": "2026-12-10"
+  },
+  "windowed_envelope_growth": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "601218c42223",
+   "label": "A:thm:growth",
+   "number": "18.26",
+   "page": "233",
+   "printed": "Theorem 18.26",
+   "verified_fingerprint": "601218c42223",
+   "verified_on": "2026-12-10"
+  },
+  "windowed_positivity_transports": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "435594b2ff45",
+   "label": "A:prop:wpos",
+   "number": "18.25",
+   "page": "233",
+   "printed": "Proposition 18.25",
+   "verified_fingerprint": "435594b2ff45",
+   "verified_on": "2026-12-10"
+  },
+  "windowed_thorin_criterion": {
+   "environment": "corollary",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "d18694f9e4cd",
+   "label": "A:cor:criterion",
+   "number": "18.27",
+   "page": "234",
+   "printed": "Corollary 18.27",
+   "verified_fingerprint": "d18694f9e4cd",
+   "verified_on": "2026-12-10"
+  },
+  "windowed_thorin_density_forms": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "76f4be102994",
+   "label": "A:prop:wform",
+   "number": "18.24",
+   "page": "232",
+   "printed": "Proposition 18.24",
+   "verified_fingerprint": "76f4be102994",
+   "verified_on": "2026-12-10"
+  },
+  "xi_is_entire_ridge_function": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "3e2fa895a0f8",
+   "label": "prop:ridge",
+   "number": "7.4",
+   "page": "57",
+   "printed": "Proposition 7.4",
+   "verified_fingerprint": "3e2fa895a0f8",
+   "verified_on": "2026-12-10"
+  },
+  "xi_is_ggc_after_dirichlet_grh": {
+   "environment": "corollary",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "1610ed0c9c78",
+   "label": "v:cor:xiGGC",
+   "number": "20.18",
+   "page": "281",
+   "printed": "Corollary 20.18",
+   "verified_fingerprint": "1610ed0c9c78",
+   "verified_on": "2026-12-10"
+  },
+  "zero_free_half_plane_parabola": {
+   "environment": "lemma",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "891c4fe5d357",
+   "label": "lem:parabola",
+   "number": "10.6",
+   "page": "111",
+   "printed": "Lemma 10.6",
+   "verified_fingerprint": "891c4fe5d357",
+   "verified_on": "2026-12-10"
+  }
+ },
+ "updated": "2026-12-10",
+ "zenodo": {
+  "draft": {
+   "doi": "10.5281/zenodo.25070599",
+   "html": "https://zenodo.org/deposit/25070599",
+   "id": 25070599,
+   "reserved_on": "2026-12-10",
+   "version": "1.0.0"
+  }
+ }
+}

@@ -1,0 +1,34 @@
+# Chapter 8. Latent Structures for $\Xi$ and Zeta
+
+<!-- cite:begin -->
+From *Linnik and Goldbach: Zeros, Powers of Two and the Thorin Programme* by Nicholas G. Polson and Vadim Sokolov (2026), chapter 8. Cite as Polson and Sokolov (2026), *Linnik and Goldbach: Zeros, Powers of Two and the Thorin Programme*, edition 1, https://doi.org/10.5281/zenodo.25070599. Book page: https://vsokolov.org/books/linnik_goldbach/. Source: https://github.com/VadimSokolov/linnik_goldbach.
+<!-- cite:end -->
+
+This chapter, taken from the authors' companion volume Computing the Riemann Hypothesis, asks whether the approach to the Riemann hypothesis over finite fields, through Frobenius and Stepanov's method, can be read as a latent variable model, with the zeta function as partition function. Over a curve the count of points is a marginal on an augmented space, zeta is the partition function of a gas of closed points, and the Weil bound says a positive latent measure on the circle exists. The chapter carries each to the integers: the gas of primes, Chebyshev's identity with two marginals, the theta function as the symmetrizing weight, and Chebyshev's hedge. For Xi the Chebyshev statistic is an exactly symmetric sum over zeros with, under RH, a limiting law that is not normal. It then asks for a ferromagnetic spin system with the Lee and Yang property whose partition function would be Xi. The Lee and Yang property of the Polya law is equivalent to the Thorin property of the reciprocal of its moment generating function, so the problem is the Thorin programme, and the cumulant signs hold at every order using verified zeros to height 3 times 10^12. An unconditional latent model exists, a random partition function with independent Gamma variables; truncating or folding it gives finite systems, each with two of three properties: explicit, convergent, zeros on the line. It does not prove RH.
+
+## From the literature
+
+- The Weil bound, Riemann and Roch, and the Stepanov method (Stepanov 1969; Bombieri 1973; Schmidt 1976).
+- The Swendsen and Wang algorithm (Edwards and Sokal 1988), rapid mixing of the Ising model (Jerrum and Sinclair 1993), and the central limit theorem for points on hyperelliptic curves (Kurlberg and Rudnick 2009).
+- The scale of fluctuations of the Mobius sequence (Good and Churchhouse 1968) and the theta divisor of a number field (van der Geer and Schoof 2000).
+- The Rubinstein draft (2026 preprint) on the claimed proof of GRH announced by Alpoge.
+- Xi as the moment function of a random partition function (Biane, Pitman and Yor 2001), and the Lee and Yang theorem (1952; Newman 1974, 1976).
+
+## New results
+
+<!-- results:begin -->
+- [The Chebyshev statistic of xi and its symmetry](../RESULTS.md#chebyshev_statistic_of_xi) (Theorem 8.13, page 79; proved): Adding the infinite place to the Chebyshev remainder gives a sum over the zeros of xi that is exactly symmetric under x to 1 over x. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Limiting law of the Chebyshev statistic of xi under RH](../RESULTS.md#law_of_the_chebyshev_statistic) (Theorem 8.14, page 80; conditional on the Riemann hypothesis): Under RH the Chebyshev statistic has a limiting law with mean zero and variance about 7.4 times ten to the minus five, which is an infinite convolution of arcsine laws and not normal if the ordinates are independent. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Positivity of the real part of the log derivative of xi and RH](../RESULTS.md#positivity_along_the_cauchy_flow) (Theorem 8.16, page 82; proved): The real part of the logarithmic derivative of xi is positive to the right of the line exactly when RH holds, and under RH it evolves by the Cauchy kernel in sigma. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [RH is equivalent to boundedness and almost periodicity of the Chebyshev statistic](../RESULTS.md#stability_of_the_chebyshev_motion) (Theorem 8.17, page 83; proved): RH is equivalent to the Chebyshev statistic of xi being bounded above, or almost periodic, which is the stability of a linear flow with one coordinate per zero. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Lee and Yang property of the Polya law is the Thorin property](../RESULTS.md#lee_and_yang_is_thorin) (Theorem 8.19, page 91; proved): The Riemann hypothesis, the Lee and Yang property of the Polya law, and the Thorin property of the reciprocal of its moment generating function are the same statement, so a ferromagnetic latent structure for Xi would give RH and the problem is the Thorin programme. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Cumulants of the Polya law alternate in sign at every order](../RESULTS.md#polya_cumulants_alternate_in_sign) (Theorem 8.20, page 91; proved): The necessary sign conditions for the Lee and Yang property hold for the cumulants of the Polya law at every order, using the published verification of the zeros up to a large height. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Truncated latent systems for xi and convergence of their zeros](../RESULTS.md#truncated_systems_for_xi) (Proposition 8.22, page 93; proved): Truncating the random partition function model gives explicit finite systems whose zeros converge to the zeros of xi; the rate is not proved. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Folded self dual finite systems converging to xi](../RESULTS.md#folded_systems_for_xi) (Proposition 8.23, page 95; proved): Folding the latent scale at its self dual point gives entire finite systems that are exactly symmetric and real on the critical line and converge to xi at a super exponential rate. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Folded systems have finitely many real zeros](../RESULTS.md#folded_systems_finitely_many_real_zeros) (Proposition 8.24, page 97; proved): Each folded finite system tends to a small positive constant on the critical line, so it has only finitely many real zeros. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+- [Complex Gamma weights in the folded formula for xi](../RESULTS.md#complex_gamma_weights_for_xi) (Proposition 8.25, page 98; proved): Folding at a rotated point gives an exact formula for xi whose weights on the integers are tail probabilities of Gamma laws with complex shape. First stated in Polson and Sokolov (2026), Computing the Riemann Hypothesis.
+<!-- results:end -->
+
+## Key terms
+
+latent variable model, partition function, gas of primes, Chebyshev statistic, Chebyshev hedge, Weil positivity, Riemann hypothesis for curves, Stepanov method, augmented space, Edwards Sokal, Swendsen Wang, symmetrizing weight, theta function, Kurlberg Rudnick

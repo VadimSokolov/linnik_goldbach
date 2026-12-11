@@ -1,0 +1,150 @@
+# book.yaml: the facts about the book, kept in one place.
+# bookrepo.py generates RESULTS.md, CITATION.cff, the README block and the summary blocks from this file and results.yaml.
+# The books website reads it too. Guide: references/repository.md of the book-writing skill.
+
+slug: linnik_goldbach                     # lowercase letters, digits and underscores; also the name of the book's page on the site
+title: "Linnik and Goldbach"
+subtitle: "Zeros, Powers of Two and the Thorin Programme"
+authors:
+  - given: "Nicholas G."
+    family: "Polson"
+    orcid: ""
+    affiliation: "Booth School of Business, University of Chicago"
+  - given: "Vadim"
+    family: "Sokolov"
+    orcid: "0000-0002-6618-2965"
+    affiliation: "George Mason University"
+credit_names: ""                 # how a citation names the authors, e.g. "Polson and Sokolov"; empty: built from the family names
+year: 2026
+edition: "1"
+version: "1.0.0"                 # the release tag is v<version>
+date_released: "2026-12-10"             # YYYY-MM-DD, set at release
+publisher: "Independently published"                    # "Independently published" (the imprint KDP shows for a free KDP ISBN)
+# no isbn: a free KDP ISBN may be used only on KDP, so it goes on the ISBN line of kdp.md (private) and is not printed in
+# the PDF unless kdp.md says "ISBN on the copyright page: yes" (kdp.py interior); this file is published (references/publishing.md)
+doi: "10.5281/zenodo.25070599" # this edition's DOI; zenodo.py reserve writes it before the final build
+license_text: CC-BY-4.0          # text, figures and PDF
+license_code: MIT
+repository: https://github.com/VadimSokolov/linnik_goldbach   # the public repository; its name is the slug
+site_page: https://vsokolov.org/books/linnik_goldbach/    # the book page on the website; its PDF link is the GitHub release asset
+language: en
+print_url: ""                    # where to buy the printed book (optional)
+html_url: ""                     # Quarto books only: where the HTML edition (the book as a website) is served, https://vsokolov.org/<repository>/
+cover_image: "pdf/cover.jpg"                  # front cover image (PNG or JPEG, about 1600 px tall) in the repository, e.g. pdf/cover.png
+pdf: pdf/linnik_goldbach.pdf              # the released PDF; bookrepo.py pdf copies the build here
+keywords: ["Goldbach conjecture", "Linnik's theorem", "least prime in an arithmetic progression", "Linnik's constant", "powers of two", "circle method", "Riemann hypothesis", "generalized Riemann hypothesis", "generalized gamma convolutions", "Thorin measures", "explicit formula", "large deviations"]
+short_description: "Linnik's work on Goldbach's problem, the least prime in a progression and the arithmetic of probability laws, read through the Thorin reformulation of the Riemann hypothesis, with every number checked by computation and the 2026 announced proof of GRH treated as a hypothesis."
+description: |
+  This book studies the work of Yuri Linnik on additive prime number theory and on the arithmetic of probability laws, and asks how far statements about the zeros of L functions can carry the binary Goldbach problem. It covers Linnik's theorem on Goldbach numbers with a bounded number of powers of two, the least prime in an arithmetic progression and Linnik's constant, the dispersion method, the elementary solution of Waring's problem, the density method for three primes and the decomposition theory of probability laws, and it reads each of them through the Thorin programme, in which the Riemann hypothesis becomes the positivity of a measure attached to a generalised gamma convolution. The last part asks what would follow for the Linnik Goldbach problem from the proof of GRH for Dirichlet L functions announced in 2026, taken as a hypothesis, and proposes a non concentration conjecture that would reduce the number of powers of two. Every number the book quotes is checked by computation, and the code is in the repository.
+
+  The new results include an exact computation of the lacunary exponent behind the records for the powers of two, as a large deviation rate given by a pressure, which reproduces the constants of Pintz and Ruzsa and of Johnston and Trudgian and shows them optimal for their sets under a numerically checked hypothesis; one sided criteria in which a bound on averaged Goldbach counts, for sums of two or of k primes, is equivalent to the Riemann hypothesis; the generalised Riemann hypothesis for Dedekind zeta functions written as a support condition on Thorin measures; an unconditional bound on the negative part of the reciprocal law of the xi function; and, conditional on a zero free half plane for Dirichlet L functions and on a 2025 zero density estimate of Chen, Gupta and Li, the exponent seven thirds for the least prime in an arithmetic progression. The proof of the generalised Riemann hypothesis announced in November 2026 is treated throughout as a hypothesis, and the book explains why statements about zeros alone are not expected to prove binary Goldbach.
+source:
+  format: latex
+  dir: .
+  main: linnik_goldbach_book.tex
+  aux: build/linnik_goldbach_book.aux        # written by the build (latexmk -outdir=build)
+  toc: build/linnik_goldbach_book.toc
+  pdf: build/linnik_goldbach_book.pdf        # the built PDF; bookrepo.py pdf copies it to pdf above
+  meta: bookmeta.tex   # generated: \BookDOI, \BookVersion ... for the copyright page (\BookISBN only in the print build); \input it in the preamble
+macros: "linnik_goldbach_book.tex"                       # the file that defines the book's macros, e.g. source/main.tex
+code_dir: code             # empty if the book has no code
+environments: {}                 # printed names that \newtheorem does not declare, e.g. {thm: Theorem}
+related_papers:                  # the authors' own papers that results come from; KEY is used in results.yaml origin
+  - key: polson_sokolov_crh
+    citation: "Polson and Sokolov (2026), Computing the Riemann Hypothesis"
+    url: https://github.com/VadimSokolov/computing_rh
+  - key: polson_hilbert8
+    citation: "Polson (2017), On Hilbert's 8th problem, arXiv:1708.02653"
+    url: https://arxiv.org/abs/1708.02653
+#  - key: smith2026x
+#    citation: "Smith and Jones (2026), Title of the paper, arXiv:2601.00001"
+#    url: https://arxiv.org/abs/2601.00001
+chapters:
+  - key: "1"
+    title: "Introduction"
+    stem: 01_introduction
+  - key: "2"
+    title: "The Thorin Programme"
+    stem: 02_the_thorin_programme
+  - key: "3"
+    title: "Linnik's Arithmetic of Zeros and Powers of Two"
+    stem: 03_linniks_arithmetic_of_zeros_and_powers_of_two
+  - key: "4"
+    title: "The Circle Method, Measured"
+    stem: 04_the_circle_method_measured
+  - key: "5"
+    title: "Hilbert, Waring and Linnik's Elementary Method"
+    stem: 05_hilbert_waring_and_linniks_elementary_method
+  - key: "6"
+    title: "A Small Prime, Dispersion and Parity"
+    stem: 06_a_small_prime_dispersion_and_parity
+  - key: "7"
+    title: "Linnik's Arithmetic of Probability Laws and $\\Xi$"
+    stem: 07_linniks_arithmetic_of_probability_laws_and_xi
+  - key: "8"
+    title: "Latent Structures for $\\Xi$ and Zeta"
+    stem: 08_latent_structures_for_xi_and_zeta
+  - key: "9"
+    title: "An Off Line Zero, Seen Twice"
+    stem: 09_an_off_line_zero_seen_twice
+  - key: "10"
+    title: "Number Fields and Families of $L$ Functions"
+    stem: 10_number_fields_and_families_of_l_functions
+  - key: "11"
+    title: "Heath Brown's Method for Linnik's Constant"
+    stem: 11_heath_browns_method_for_linniks_constant
+  - key: "12"
+    title: "Zeros in the Goldbach Count"
+    stem: 12_zeros_in_the_goldbach_count
+  - key: "13"
+    title: "Goldbach in Arithmetic Progressions"
+    stem: 13_goldbach_in_arithmetic_progressions
+  - key: "14"
+    title: "Three Primes in Thorin Form"
+    stem: 14_three_primes_in_thorin_form
+  - key: "15"
+    title: "Mean Squares of Goldbach Counts"
+    stem: 15_mean_squares_of_goldbach_counts
+  - key: "16"
+    title: "Goldbach over $\\mathbb{F}_2[t]$, Where RH Is a Theorem"
+    stem: 16_goldbach_over_f2t_where_rh_is_a_theorem
+  - key: "17"
+    title: "Alpöge's GRH and the Linnik Constant"
+    stem: 17_alpoges_grh_and_the_linnik_constant
+  - key: "18"
+    title: "The Chain to RH and the Alpöge Architecture"
+    stem: 18_the_chain_to_rh_and_the_alpoge_architecture
+  - key: "19"
+    title: "The Problem after 2026: Overview, Questions and Progress"
+    stem: 19_the_problem_after_2026
+  - key: "20"
+    title: "The Linnik Goldbach Problem after the Dirichlet GRH"
+    stem: 20_the_linnik_goldbach_problem_after_the_dirichlet
+  - key: "21"
+    title: "The Twisted Chebyshev Inequality and Linnik's Problems"
+    stem: 21_the_twisted_chebyshev_inequality
+  - key: "22"
+    title: "From Six Powers towards Goldbach: a Non Concentration Conjecture"
+    stem: 22_from_six_powers_towards_goldbach
+  - key: "23"
+    title: "Progress and Open Problems"
+    stem: 23_progress_and_open_problems
+  - key: "24"
+    title: "Possible Paths to Goldbach"
+    stem: 24_possible_paths_to_goldbach
+  - key: "A"
+    title: "Computations"
+    stem: a_computations
+  - key: "B"
+    title: "Notation and Constants"
+    stem: b_notation_and_constants
+  - key: "C"
+    title: "Further Reading and Chronology"
+    stem: c_further_reading_and_chronology
+  - key: "D"
+    title: "Index of Open Problems"
+    stem: d_index_of_open_problems
+style:
+  forbid: ["—", "–"]             # characters that may not appear in published text
+  no_hyphenated_words: true
+  allow_hyphenated: []           # words that keep their hyphen, e.g. names

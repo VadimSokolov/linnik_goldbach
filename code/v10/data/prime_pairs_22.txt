@@ -1,0 +1,12 @@
+N=2^22
+k=1: shifts 210, mean ratio 0.99992, max |ratio-1| 0.00933, rms error = N^0.652, max error = N^0.730
+  h=2^2-2: S(h)=1.3203 ratio=1.00933 error/sqrt(N)=25.2
+  h=2^3-2: S(h)=2.6406 ratio=0.99840 error/sqrt(N)=-8.6
+  h=2^4-2: S(h)=1.5844 ratio=1.00020 error/sqrt(N)=0.6
+  h=2^5-2: S(h)=3.5209 ratio=1.00091 error/sqrt(N)=6.5
+  h=2^7-2: S(h)=3.1688 ratio=1.00152 error/sqrt(N)=9.8
+  h=2^9-2: S(h)=3.7556 ratio=0.99986 error/sqrt(N)=-1.1
+  h=2^11-2: S(h)=3.0352 ratio=1.00035 error/sqrt(N)=2.2
+  h=2^13-2: S(h)=4.6091 ratio=0.99883 error/sqrt(N)=-11.0
+k=2 (h <= N/2): shifts 12194, mean ratio 1.00006, max |ratio-1| 0.01316, rms error = N^0.647, max error = N^0.743
+random even h <= N/2: shifts 2996, mean ratio 1.00001, max |ratio-1| 0.01164, rms error = N^0.642, max error = N^0.746

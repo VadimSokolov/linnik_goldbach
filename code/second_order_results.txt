@@ -1,0 +1,27 @@
+zeros used: 1500
+J/x:   mean 0.5052 sd 0.7639 | even x mean 1.0199 | odd x mean -0.0095
+J0/x:  mean -0.0059 sd 0.4802 | even x mean -0.0022 | odd x mean -0.0096
+psi2(x)/(2x): mean over all x 0.5111
+ZZ/x: mean 0.0016 sd 0.2300
+corr(J0, ZZ) = 0.4865
+residual (J0 - ZZ)/x: mean -0.0075 sd 0.4195 max 1.3636
+residual / sqrt(x) log^2 x: max 27.4417
+J0 / sqrt(x) log^2 x: max 26.7001 ; J0/x max 1.5604
+  log|J0| ~ 0.998 log x + -1.354  (envelope fit over log x)
+    block x in [1.0e+05,2.2e+05): max |J0|/x = 1.5604, max |J0|/sqrt(x) = 611.35
+    block x in [2.2e+05,4.7e+05): max |J0|/x = 1.3088, max |J0|/sqrt(x) = 837.71
+    block x in [4.7e+05,1.0e+06): max |J0|/x = 1.4736, max |J0|/sqrt(x) = 1278.50
+    block x in [1.0e+06,2.2e+06): max |J0|/x = 1.2884, max |J0|/sqrt(x) = 1880.99
+    block x in [2.2e+06,4.9e+06): max |J0|/x = 1.1592, max |J0|/sqrt(x) = 2262.92
+    block x in [4.9e+06,1.1e+07): max |J0|/x = 1.4691, max |J0|/sqrt(x) = 4323.17
+    block x in [1.1e+07,2.3e+07): max |J0|/x = 1.0735, max |J0|/sqrt(x) = 5065.75
+    block x in [2.3e+07,5.0e+07): max |J0|/x = 1.4530, max |J0|/sqrt(x) = 8013.43
+  log|J0-ZZ| ~ 0.996 log x + -1.480  (envelope fit over log x)
+    block x in [1.0e+05,2.2e+05): max |J0-ZZ|/x = 1.2480, max |J0-ZZ|/sqrt(x) = 488.99
+    block x in [2.2e+05,4.7e+05): max |J0-ZZ|/x = 1.0883, max |J0-ZZ|/sqrt(x) = 639.76
+    block x in [4.7e+05,1.0e+06): max |J0-ZZ|/x = 1.2681, max |J0-ZZ|/sqrt(x) = 1100.18
+    block x in [1.0e+06,2.2e+06): max |J0-ZZ|/x = 1.1032, max |J0-ZZ|/sqrt(x) = 1618.57
+    block x in [2.2e+06,4.9e+06): max |J0-ZZ|/x = 1.0902, max |J0-ZZ|/sqrt(x) = 2030.32
+    block x in [4.9e+06,1.1e+07): max |J0-ZZ|/x = 1.2218, max |J0-ZZ|/sqrt(x) = 3437.78
+    block x in [1.1e+07,2.3e+07): max |J0-ZZ|/x = 1.3636, max |J0-ZZ|/sqrt(x) = 6435.04
+    block x in [2.3e+07,5.0e+07): max |J0-ZZ|/x = 1.3636, max |J0-ZZ|/sqrt(x) = 8450.00

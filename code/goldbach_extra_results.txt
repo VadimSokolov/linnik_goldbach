@@ -1,0 +1,26 @@
+Part A: FFTs to 30000000 in 11.6s
+  block 2^12: worst 0.1778 sd 0.03691  mean dev^2 / mean 2V = 0.1195  min ratio 0.8222
+  block 2^13: worst 0.1450 sd 0.03122  mean dev^2 / mean 2V = 0.1410  min ratio 0.8550
+  block 2^14: worst 0.1139 sd 0.02528  mean dev^2 / mean 2V = 0.1543  min ratio 0.8977
+  block 2^15: worst 0.1019 sd 0.02036  mean dev^2 / mean 2V = 0.1723  min ratio 0.8981
+  block 2^16: worst 0.0826 sd 0.01607  mean dev^2 / mean 2V = 0.1877  min ratio 0.9174
+  block 2^17: worst 0.0611 sd 0.01249  mean dev^2 / mean 2V = 0.2006  min ratio 0.9389
+  block 2^18: worst 0.0508 sd 0.00971  mean dev^2 / mean 2V = 0.2169  min ratio 0.9511
+  block 2^19: worst 0.0428 sd 0.00749  mean dev^2 / mean 2V = 0.2275  min ratio 0.9611
+  block 2^20: worst 0.0326 sd 0.00570  mean dev^2 / mean 2V = 0.2388  min ratio 0.9689
+  block 2^21: worst 0.0266 sd 0.00433  mean dev^2 / mean 2V = 0.2496  min ratio 0.9734
+  block 2^22: worst 0.0205 sd 0.00327  mean dev^2 / mean 2V = 0.2581  min ratio 0.9812
+  block 2^23: worst 0.0155 sd 0.00246  mean dev^2 / mean 2V = 0.2669  min ratio 0.9845
+  fits: worst 2.554 X^-0.315 ; sd 0.825 X^-0.360
+  block 2^20: observed sd 0.00570   diagonal model 0.01141
+  block 2^21: observed sd 0.00433   diagonal model 0.00849
+  block 2^22: observed sd 0.00327   diagonal model 0.00631
+  block 2^23: observed sd 0.00246   diagonal model 0.00467
+  min ratio on [1e6,3e7]: 0.9658 at n=1044652
+Part B: even 6<=n<=1e7: min r(n) = 1 (all positive: True); min Chen count 2
+  n in [1e+04,2e+04): mean Chen/Goldbach ratio 2.824, min 1.721, max 3.725, log log n = 2.220
+  n in [1e+05,2e+05): mean Chen/Goldbach ratio 3.104, min 1.964, max 3.781, log log n = 2.443
+  n in [1e+06,2e+06): mean Chen/Goldbach ratio 3.330, min 2.123, max 3.834, log log n = 2.626
+  n in [5e+06,1e+07): mean Chen/Goldbach ratio 3.463, min 2.269, max 3.916, log log n = 2.736
+Part C: max |psiT(N) - N + log 2pi| over N in [100, 7.5e+05]: 1.952e-02 ; at N >= 1e4: 1.901e-04
+  F(N) - N^2 + 2N log 2pi = (psiT-N)^2 + 2N(psiT - N + log 2pi): max |second term| for N>=1e4: 4.802e+00

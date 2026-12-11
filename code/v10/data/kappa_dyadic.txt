@@ -1,0 +1,4 @@
+N=2^20: pairs 190, kappa = 0.99777, mean singular series 2.3243 (limit 2*C0*R0/... = 2.5569)
+N=2^22: pairs 231, kappa = 0.99900, mean singular series 2.3429 (limit 2*C0*R0/... = 2.5569)
+N=2^24: pairs 276, kappa = 0.99937, mean singular series 2.3528 (limit 2*C0*R0/... = 2.5569)
+N=2^26: pairs 325, kappa = 0.99980, mean singular series 2.3696 (limit 2*C0*R0/... = 2.5569)

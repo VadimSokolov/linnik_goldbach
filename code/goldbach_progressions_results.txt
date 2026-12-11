@@ -1,0 +1,14 @@
+chi_-4: 57 zeros below 110; first five 6.0209, 10.2438, 12.9881, 16.3426, 18.2920
+chi_-3: 52 zeros below 110; first five 8.0397, 11.2492, 15.7046, 18.2620, 20.4558
+chi_-4: M on 1600 points in 23.1s; corr(M/x^1.5, zero sum) on [1e5,5e7] = 0.9998; residual/x mean -0.787 sd 1.625; share of x with M>0: 0.489
+   x=1e+05  M/x^1.5= 0.05021  zero sum= 0.05300
+   x=1e+06  M/x^1.5=-0.03796  zero sum=-0.03678
+   x=1e+07  M/x^1.5=-0.04924  zero sum=-0.04964
+   x=5e+07  M/x^1.5= 0.06186  zero sum= 0.06194
+   spectral peaks: 6.01, 10.25, 12.98, 16.33
+chi_-3: M on 1600 points in 24.1s; corr(M/x^1.5, zero sum) on [1e5,5e7] = 0.9986; residual/x mean -0.963 sd 1.719; share of x with M>0: 0.459
+   x=1e+05  M/x^1.5=-0.01438  zero sum=-0.00850
+   x=1e+06  M/x^1.5=-0.00686  zero sum=-0.00637
+   x=1e+07  M/x^1.5=-0.00850  zero sum=-0.00784
+   x=5e+07  M/x^1.5=-0.01173  zero sum=-0.01121
+   spectral peaks: 8.04, 11.24, 15.71, 18.27, 20.45

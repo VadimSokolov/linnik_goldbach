@@ -1,0 +1,14 @@
+{
+ "chi_-4": {
+  "predicted_share": 0.49508358831173693,
+  "sd": 0.04186631505071195,
+  "zero_sum_share": 0.49265,
+  "zero_sum_share_nobias": 0.49615
+ },
+ "chi_-3": {
+  "predicted_share": 0.4884343079294771,
+  "sd": 0.0258775479005137,
+  "zero_sum_share": 0.4561,
+  "zero_sum_share_nobias": 0.4659
+ }
+}

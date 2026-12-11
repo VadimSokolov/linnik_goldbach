@@ -1,0 +1,26 @@
+Part 1: G on 1600 points in 27.1s, 1500 zeros
+mean of E/x over log x in [1e5,5e7]: -3.1970   (-2 log 2pi = -3.6758)
+after removing -2x log 2pi: mean 0.4787, sd 0.7440, max abs 2.4397
+E/x: sd 0.7440, max abs 5.4079
+  x=1e+05  E/x=-3.230  (E+2x log2pi)/x=0.445
+  x=1e+06  E/x=-2.642  (E+2x log2pi)/x=1.033
+  x=1e+07  E/x=-3.178  (E+2x log2pi)/x=0.498
+  x=5e+07  E/x=-2.232  (E+2x log2pi)/x=1.443
+spectral peaks: 14.14, 21.03, 25.01, 30.43, 32.92
+corr(D, H)/x^1.5 on [1e5,5e7]: 0.9871
+Part 2: psi_2 to 10000000 by FFT in 3.4s
+  n in [1e+04,1e7]: min psi2/(n S) = 0.8840 at n=12328, mean 1.0000, 0.1% quantile 0.9706
+  n in [1e+05,1e7]: min psi2/(n S) = 0.9337 at n=113504, mean 1.0000, 0.1% quantile 0.9763
+  n in [1e+06,1e7]: min psi2/(n S) = 0.9658 at n=1044652, mean 1.0000, 0.1% quantile 0.9848
+  block [    4096,    8192): worst |ratio-1| 0.1778  sd 0.03691
+  block [    8192,   16384): worst |ratio-1| 0.1450  sd 0.03122
+  block [   16384,   32768): worst |ratio-1| 0.1139  sd 0.02528
+  block [   32768,   65536): worst |ratio-1| 0.1019  sd 0.02036
+  block [   65536,  131072): worst |ratio-1| 0.0826  sd 0.01607
+  block [  131072,  262144): worst |ratio-1| 0.0611  sd 0.01249
+  block [  262144,  524288): worst |ratio-1| 0.0508  sd 0.00971
+  block [  524288, 1048576): worst |ratio-1| 0.0428  sd 0.00749
+  block [ 1048576, 2097152): worst |ratio-1| 0.0326  sd 0.00570
+  block [ 2097152, 4194304): worst |ratio-1| 0.0266  sd 0.00433
+  block [ 4194304, 8388608): worst |ratio-1| 0.0205  sd 0.00327
+  fit worst ~ 2.390 X^(-0.309);  sd ~ 0.775 X^(-0.354)

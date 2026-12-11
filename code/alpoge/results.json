@@ -1,0 +1,16 @@
+{
+  "YMAX": 10000000,
+  "c0": 0.04619141793224202,
+  "observed_max": 0.022680887150044318,
+  "n_zeros": 1500,
+  "last_zero": 1980.9100430910241,
+  "stieltjes_partial": 0.0451064727800391,
+  "stieltjes_tail": 0.0010852007119839858,
+  "stieltjes_total": 0.046191673492023085,
+  "meansq_observed": 7.467058086662427e-05,
+  "meansq_predicted": 7.420118985522477e-05,
+  "rms_observed": 0.008641214085221142,
+  "rms_predicted": 0.008614011252327499,
+  "explicit_recon_maxerr_1e4": 3.165235668058791e-05,
+  "k0": 13
+}

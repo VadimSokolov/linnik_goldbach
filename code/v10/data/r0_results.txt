@@ -1,0 +1,11 @@
+Partial sums of R0 over odd squarefree d up to D (r0_partial.py)
+D = 1e5      1.93567211
+D = 3e5      1.93615199
+D = 1e6      1.93642182
+D = 3e6      1.93654398
+D = 1e7      1.93661186
+
+Grouped by order n up to 140, exact rationals (r0_by_order.py 140)   1.9299359356
+Direct sum, d up to 1e7, order at most 140 (r0_split.py)              1.9299312472
+Direct sum, d up to 1e7, order above 140 (r0_split.py)                0.0066806100
+Combined lower bound for R0                                           1.93661655

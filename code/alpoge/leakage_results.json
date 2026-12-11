@@ -1,0 +1,154 @@
+{
+  "table": [
+    {
+      "theta": 0.5,
+      "delta": 0.1,
+      "c": 0.0011176791477547493,
+      "beta_min": 448.1056235299752,
+      "beta_max_first_zero": 200.54045483238684,
+      "ok_first_zero": false,
+      "beta_max_verified": 9e+24
+    },
+    {
+      "theta": 0.5,
+      "delta": 0.15,
+      "c": 0.0023857794278931144,
+      "beta_min": 210.3252152602976,
+      "beta_max_first_zero": 200.54045483238684,
+      "ok_first_zero": false,
+      "beta_max_verified": 9e+24
+    },
+    {
+      "theta": 0.5,
+      "delta": 0.2,
+      "c": 0.00403170757225417,
+      "beta_min": 124.76709903727186,
+      "beta_max_first_zero": 200.54045483238684,
+      "ok_first_zero": true,
+      "beta_max_verified": 9e+24
+    },
+    {
+      "theta": 0.5,
+      "delta": 0.25,
+      "c": 0.005998966657020766,
+      "beta_min": 84.0979377481299,
+      "beta_max_first_zero": 200.54045483238684,
+      "ok_first_zero": true,
+      "beta_max_verified": 9e+24
+    },
+    {
+      "theta": 0.5,
+      "delta": 0.3333,
+      "c": 0.009866440010329103,
+      "beta_min": 51.42725092129535,
+      "beta_max_first_zero": 200.54045483238684,
+      "ok_first_zero": true,
+      "beta_max_verified": 9e+24
+    },
+    {
+      "theta": 0.5,
+      "delta": 0.5,
+      "c": 0.019229134981808227,
+      "beta_min": 26.753010901397037,
+      "beta_max_first_zero": 200.54045483238684,
+      "ok_first_zero": true,
+      "beta_max_verified": 9e+24
+    },
+    {
+      "theta": 0.5,
+      "delta": 1.0,
+      "c": 0.05368037146652016,
+      "beta_min": 10.066628154750195,
+      "beta_max_first_zero": 200.54045483238684,
+      "ok_first_zero": true,
+      "beta_max_verified": 9e+24
+    },
+    {
+      "theta": 0.6,
+      "delta": 0.1,
+      "c": 0.0011176791477547493,
+      "beta_min": 358.68449882398016,
+      "beta_max_first_zero": 250.53806854048355,
+      "ok_first_zero": false,
+      "beta_max_verified": 1.125e+25
+    },
+    {
+      "theta": 0.6,
+      "delta": 0.15,
+      "c": 0.0023857794278931144,
+      "beta_min": 168.46017220823808,
+      "beta_max_first_zero": 250.53806854048355,
+      "ok_first_zero": true,
+      "beta_max_verified": 1.125e+25
+    },
+    {
+      "theta": 0.6,
+      "delta": 0.2,
+      "c": 0.00403170757225417,
+      "beta_min": 100.0136792298175,
+      "beta_max_first_zero": 250.53806854048355,
+      "ok_first_zero": true,
+      "beta_max_verified": 1.125e+25
+    },
+    {
+      "theta": 0.6,
+      "delta": 0.25,
+      "c": 0.005998966657020766,
+      "beta_min": 67.47835019850392,
+      "beta_max_first_zero": 250.53806854048355,
+      "ok_first_zero": true,
+      "beta_max_verified": 1.125e+25
+    },
+    {
+      "theta": 0.6,
+      "delta": 0.3333,
+      "c": 0.009866440010329103,
+      "beta_min": 41.34180073703628,
+      "beta_max_first_zero": 250.53806854048355,
+      "ok_first_zero": true,
+      "beta_max_verified": 1.125e+25
+    },
+    {
+      "theta": 0.6,
+      "delta": 0.5,
+      "c": 0.019229134981808227,
+      "beta_min": 21.60240872111763,
+      "beta_max_first_zero": 250.53806854048355,
+      "ok_first_zero": true,
+      "beta_max_verified": 1.125e+25
+    },
+    {
+      "theta": 0.6,
+      "delta": 1.0,
+      "c": 0.05368037146652016,
+      "beta_min": 8.253302523800155,
+      "beta_max_first_zero": 250.53806854048355,
+      "ok_first_zero": true,
+      "beta_max_verified": 1.125e+25
+    }
+  ],
+  "delta_min_first_zero_theta_half": 0.15394189004515027,
+  "rates": [
+    {
+      "beta0": 0.75,
+      "lower": -3.3758795736778655,
+      "window": -3.3843902633457743,
+      "leakage": -3.3865249649682823,
+      "margin": 0.0085106896679088
+    },
+    {
+      "beta0": 0.6,
+      "lower": -3.380994674344636,
+      "window": -3.3843902633457743,
+      "leakage": -3.3865249649682823,
+      "margin": 0.003395589001138344
+    },
+    {
+      "beta0": 0.51,
+      "lower": -3.3840512228271846,
+      "window": -3.3843902633457743,
+      "leakage": -3.3865249649682823,
+      "margin": 0.00033904051858968387
+    }
+  ]
+}

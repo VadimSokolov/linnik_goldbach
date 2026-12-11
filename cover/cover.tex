@@ -1,0 +1,55 @@
+% KDP full wrap cover: 7 x 10 in trim, 0.125 in bleed, black and white interior on white paper.
+% Build with the page count of the print interior:  pdflatex "\def\InteriorPages{N}\input{cover}"
+% Spine = pages x 0.002252 in; width = 14.25 + spine; height 10.25 in. Check: kdp.py cover <interior> --cover cover.pdf
+\providecommand\InteriorPages{381}
+\documentclass{article}
+\usepackage{tikz,graphicx,xcolor}
+\pgfmathsetmacro\Spine{\InteriorPages*0.002252}
+\pgfmathsetmacro\W{14.25+\Spine}
+\pgfmathsetmacro\FrontL{7.125+\Spine}
+\pgfmathsetmacro\FrontC{\FrontL+3.5}
+\pgfmathsetmacro\SpineC{7.125+\Spine/2}
+\pgfmathsetmacro\SpineFont{min(14,(\Spine-0.125)*72*0.8)}
+\usepackage[paperwidth=\W in,paperheight=10.25in,margin=0in]{geometry}
+\usepackage{mathpazo}
+\definecolor{navy}{HTML}{13233F}
+\definecolor{gold}{HTML}{C9A24B}
+\definecolor{cream}{HTML}{EFE6D2}
+\pagestyle{empty}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+\begin{document}
+\begin{tikzpicture}[remember picture,overlay,x=1in,y=1in]
+\fill[navy] (current page.south west) rectangle (current page.north east);
+\begin{scope}[shift={(current page.south west)}]
+% spine
+\node[cream,rotate=-90] at (\SpineC,5.125) {\fontsize{\SpineFont}{\SpineFont}\selectfont\scshape Linnik and Goldbach\qquad Polson and Sokolov};
+% front cover
+\draw[gold,line width=0.8pt] (\FrontC-2.6,9.3) -- (\FrontC+2.6,9.3);
+\node[cream,align=center] at (\FrontC,8.4) {\fontsize{46}{50}\selectfont\scshape Linnik and\\[2pt]\fontsize{46}{50}\selectfont\scshape Goldbach};
+\draw[gold,line width=0.5pt] (\FrontC-1.45,7.35) -- (\FrontC+1.45,7.35);
+\node[cream,align=center] at (\FrontC,6.72) {\fontsize{19}{25}\selectfont\itshape Zeros, Powers of Two and\\\fontsize{19}{25}\selectfont\itshape the Thorin Programme};
+\node at (\FrontC,3.95) {\includegraphics[width=5.4in]{spectrum_cover.pdf}};
+\node[gold,align=center] at (\FrontC,2.5) {\fontsize{10}{12}\selectfont\itshape the zeta zeros heard in Goldbach counts below $5\cdot10^{7}$};
+\node[cream,align=center] at (\FrontC,1.4) {\fontsize{17}{22}\selectfont\scshape Nicholas G. Polson\\[3pt]\fontsize{17}{22}\selectfont\scshape Vadim Sokolov};
+\draw[gold,line width=0.8pt] (\FrontC-2.6,0.8) -- (\FrontC+2.6,0.8);
+% back cover, centre 3.625
+\draw[gold,line width=0.8pt] (1.0,9.3) -- (6.25,9.3);
+\node[cream,text width=5.25in,align=flush left,anchor=north] at (3.625,9.0) {\fontsize{10.5}{13.8}\selectfont
+Every even number from four on is a sum of two primes. Goldbach's conjecture has been checked to $4\cdot10^{18}$ and it is still open. In 1951 Yu.~V.~Linnik proved that every large even number is a sum of two primes and a bounded number of powers of two. The number of powers needed has fallen from $54000$ to eight, and to six in unrefereed preprints of 2026.
+
+\smallskip
+This book reads Linnik's work through the Thorin programme, in which the zeros of the Riemann $\xi$ function become the atoms of a Thorin measure. It follows each of Linnik's routes to Goldbach to the point where it stops and explains why statements about zeros alone cannot reach the binary conjecture. It proves that the Thorin property of a number field $\xi$ function is equivalent to its Riemann Hypothesis, recovers the zeta zeros from Goldbach counts alone, explains the second order term in Fujii's formula for the average number of Goldbach representations, and proves that a one sided lower bound on smoothed Goldbach counts is equivalent to the Riemann Hypothesis. Further chapters treat Chen's theorem and the parity barrier, measure every integral of the circle method, compute the lacunary exponent of Linnik's method as a pressure, and solve Goldbach over $\mathbf F_2[t]$ to degree $23$, where RH is a theorem and the binary problem is still open.
+
+\smallskip
+The last part asks what the proof of the Generalized Riemann Hypothesis announced in November 2026 would change, taking it as a hypothesis. Under any zero free half plane for Dirichlet $L$ functions, with a 2025 zero density estimate, the book shows that the least prime in a progression modulo $q$ is at most $q^{7/3+\varepsilon}$; under GRH the exponent is $2+\varepsilon$. Binary Goldbach would stay where it was, and the book proposes a non concentration conjecture that would reduce the number of powers of two.
+
+\smallskip
+Every number in the book is checked by computation, and the code is public.
+
+\medskip
+\textit{Nicholas G. Polson is the Robert Law Jr.\ Professor of Econometrics and Statistics at the Booth School of Business, University of Chicago. With Vadim Sokolov he is the author of Computing the Riemann Hypothesis.}};
+% barcode area kept clear: bottom right of the back cover, 2 x 1.2 in
+\end{scope}
+\end{tikzpicture}
+\end{document}

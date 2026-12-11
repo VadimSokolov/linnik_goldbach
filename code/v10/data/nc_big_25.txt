@@ -1,0 +1,11 @@
+N=2^25 base 2 L=25 P=N^0.40=1024: minor measure 0.952, int_m|S|^2/(N log N)=0.456, int_m|S|^4 = N^2.2931, sup_m|S| = N^0.680
+  c=0.30 |F_c|=N^-0.137 rho=0.995 sup=N^0.674 points=3119256
+  c=0.40 |F_c|=N^-0.244 rho=0.986 sup=N^0.670 points=490355
+  c=0.50 |F_c|=N^-0.357 rho=0.964 sup=N^0.653 points=69450
+  c=0.55 |F_c|=N^-0.416 rho=0.972 sup=N^0.647 points=24692
+  c=0.60 |F_c|=N^-0.473 rho=0.939 sup=N^0.647 points=9261
+  c=0.65 |F_c|=N^-0.550 rho=0.972 sup=N^0.639 points=2448
+  c=0.70 |F_c|=N^-0.634 rho=1.011 sup=N^0.636 points=571
+  c=0.75 |F_c|=N^-0.686 rho=1.063 sup=N^0.636 points=231
+  c=0.80 too few points (9)
+  weighted ratios k=1,2,3: 0.9985 0.9951 0.9895  mean g^2,g^4,g^6: 0.0399 0.00310 0.000370
