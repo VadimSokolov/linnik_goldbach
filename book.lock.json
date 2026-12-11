@@ -1377,12 +1377,21 @@
  },
  "updated": "2026-12-10",
  "zenodo": {
-  "draft": {
-   "doi": "10.5281/zenodo.25070599",
-   "html": "https://zenodo.org/deposit/25070599",
-   "id": 25070599,
-   "reserved_on": "2026-12-10",
-   "version": "1.0.0"
-  }
+  "concept_doi": "10.5281/zenodo.25070598",
+  "doi": "10.5281/zenodo.25070599",
+  "html": "https://zenodo.org/records/25070599",
+  "latest_id": 25070599,
+  "tag": "v1.0.0",
+  "version": "1.0.0",
+  "versions": [
+   {
+    "doi": "10.5281/zenodo.25070599",
+    "html": "https://zenodo.org/records/25070599",
+    "id": 25070599,
+    "published_on": "2026-12-10",
+    "tag": "v1.0.0",
+    "version": "1.0.0"
+   }
+  ]
  }
 }
