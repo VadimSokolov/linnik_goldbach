@@ -1,9 +1,9 @@
 {
  "edition": "1",
  "pdf": {
-  "bytes": 3610800,
+  "bytes": 3665806,
   "file": "pdf/linnik_goldbach.pdf",
-  "pages": 383,
+  "pages": 393,
   "parts": [
    {
     "first_page": "i",
@@ -78,145 +78,145 @@
    {
     "first_page": "110",
     "key": "10",
-    "last_page": "124",
-    "pages": 15,
+    "last_page": "125",
+    "pages": 16,
     "title": "Chapter 10. Number Fields and Families of $L$ Functions"
    },
    {
-    "first_page": "125",
+    "first_page": "126",
     "key": "11",
-    "last_page": "135",
+    "last_page": "136",
     "pages": 11,
     "title": "Chapter 11. Heath Brown's Method for Linnik's Constant"
    },
    {
-    "first_page": "137",
+    "first_page": "138",
     "key": "12",
-    "last_page": "152",
+    "last_page": "153",
     "pages": 16,
     "title": "Chapter 12. Zeros in the Goldbach Count"
    },
    {
-    "first_page": "153",
+    "first_page": "154",
     "key": "13",
-    "last_page": "160",
+    "last_page": "161",
     "pages": 8,
     "title": "Chapter 13. Goldbach in Arithmetic Progressions"
    },
    {
-    "first_page": "161",
+    "first_page": "162",
     "key": "14",
-    "last_page": "178",
+    "last_page": "179",
     "pages": 18,
     "title": "Chapter 14. Three Primes in Thorin Form"
    },
    {
-    "first_page": "179",
+    "first_page": "180",
     "key": "15",
-    "last_page": "186",
+    "last_page": "187",
     "pages": 8,
     "title": "Chapter 15. Mean Squares of Goldbach Counts"
    },
    {
-    "first_page": "187",
+    "first_page": "188",
     "key": "16",
-    "last_page": "193",
-    "pages": 7,
+    "last_page": "203",
+    "pages": 16,
     "title": "Chapter 16. Goldbach over $\\PazoBB F_2[t]$, Where RH Is a Theorem"
    },
    {
-    "first_page": "195",
+    "first_page": "205",
     "key": "17",
-    "last_page": "206",
+    "last_page": "216",
     "pages": 12,
     "title": "Chapter 17. Alpöge's GRH and the Linnik Constant"
    },
    {
-    "first_page": "207",
+    "first_page": "217",
     "key": "18",
-    "last_page": "240",
+    "last_page": "250",
     "pages": 34,
     "title": "Chapter 18. The Chain to RH and the Alpöge Architecture"
    },
    {
-    "first_page": "241",
+    "first_page": "251",
     "key": "19",
-    "last_page": "265",
+    "last_page": "275",
     "pages": 25,
     "title": "Chapter 19. The Problem after 2026: Overview, Questions and Progress"
    },
    {
-    "first_page": "266",
+    "first_page": "276",
     "key": "20",
-    "last_page": "292",
+    "last_page": "302",
     "pages": 27,
     "title": "Chapter 20. The Linnik Goldbach Problem after the Dirichlet GRH"
    },
    {
-    "first_page": "293",
+    "first_page": "303",
     "key": "21",
-    "last_page": "305",
+    "last_page": "315",
     "pages": 13,
     "title": "Chapter 21. The Twisted Chebyshev Inequality and Linnik's Problems"
    },
    {
-    "first_page": "306",
+    "first_page": "316",
     "key": "22",
-    "last_page": "316",
+    "last_page": "326",
     "pages": 11,
     "title": "Chapter 22. From Six Powers towards Goldbach: a Non Concentration Conjecture"
    },
    {
-    "first_page": "317",
+    "first_page": "327",
     "key": "23",
-    "last_page": "333",
-    "pages": 17,
+    "last_page": "344",
+    "pages": 18,
     "title": "Chapter 23. Progress and Open Problems"
    },
    {
-    "first_page": "334",
+    "first_page": "345",
     "key": "24",
-    "last_page": "340",
+    "last_page": "351",
     "pages": 7,
     "title": "Chapter 24. Possible Paths to Goldbach"
    },
    {
-    "first_page": "341",
+    "first_page": "352",
     "key": "A",
-    "last_page": "346",
+    "last_page": "357",
     "pages": 6,
     "title": "Appendix A. Computations"
    },
    {
-    "first_page": "347",
+    "first_page": "358",
     "key": "B",
-    "last_page": "349",
+    "last_page": "360",
     "pages": 3,
     "title": "Appendix B. Notation and Constants"
    },
    {
-    "first_page": "350",
+    "first_page": "361",
     "key": "C",
-    "last_page": "354",
+    "last_page": "365",
     "pages": 5,
     "title": "Appendix C. Further Reading and Chronology"
    },
    {
-    "first_page": "355",
+    "first_page": "366",
     "key": "D",
-    "last_page": "362",
-    "pages": 8,
+    "last_page": "372",
+    "pages": 7,
     "title": "Appendix D. Index of Open Problems"
    },
    {
-    "first_page": "363",
+    "first_page": "373",
     "key": "",
-    "last_page": "371",
+    "last_page": "381",
     "pages": 9,
     "title": "Bibliography"
    }
   ],
-  "sha256": "632926c1e3116414819e0728554ea847d86b889a6b759740c0b17b7b04bdc39e"
+  "sha256": "b7794285ff676724024d25e6b9f2c08d99a95230662a6edf997476a8b8989eb9"
  },
  "results": {
   "adding_one_zero_criterion": {
@@ -236,7 +236,7 @@
    "fingerprint": "1dc9b6758a29",
    "label": "thm:balance",
    "number": "13.2",
-   "page": "156",
+   "page": "157",
    "printed": "Theorem 13.2",
    "verified_fingerprint": "1dc9b6758a29",
    "verified_on": "2026-12-10"
@@ -258,7 +258,7 @@
    "fingerprint": "81aec76a0496",
    "label": "v:prop:tcompleted",
    "number": "21.10",
-   "page": "301",
+   "page": "311",
    "printed": "Proposition 21.10",
    "verified_fingerprint": "81aec76a0496",
    "verified_on": "2026-12-10"
@@ -296,13 +296,24 @@
    "verified_fingerprint": "749a1e62f4a1",
    "verified_on": "2026-12-10"
   },
+  "divisor_switch_over_integers": {
+   "environment": "theorem",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "722f9ec2bd3a",
+   "label": "thm:zsplit",
+   "number": "16.8",
+   "page": "200",
+   "printed": "Theorem 16.8",
+   "verified_fingerprint": "722f9ec2bd3a",
+   "verified_on": "2026-12-14"
+  },
   "dyadic_bias_series_positive_terms": {
    "environment": "proposition",
    "file": "linnik_goldbach_book.tex",
    "fingerprint": "26ba6910ef0c",
    "label": "v:prop:Aseries",
    "number": "19.10",
-   "page": "259",
+   "page": "269",
    "printed": "Proposition 19.10",
    "verified_fingerprint": "26ba6910ef0c",
    "verified_on": "2026-12-10"
@@ -313,7 +324,7 @@
    "fingerprint": "91dbd96a02eb",
    "label": "v:prop:down",
    "number": "19.13",
-   "page": "263",
+   "page": "273",
    "printed": "Proposition 19.13",
    "verified_fingerprint": "91dbd96a02eb",
    "verified_on": "2026-12-10"
@@ -324,7 +335,7 @@
    "fingerprint": "240d73fccaa8",
    "label": "v:prop:twosided",
    "number": "19.11",
-   "page": "263",
+   "page": "273",
    "printed": "Proposition 19.11",
    "verified_fingerprint": "240d73fccaa8",
    "verified_on": "2026-12-10"
@@ -335,7 +346,7 @@
    "fingerprint": "7f924c82283f",
    "label": "v:prop:up",
    "number": "19.12",
-   "page": "263",
+   "page": "273",
    "printed": "Proposition 19.12",
    "verified_fingerprint": "7f924c82283f",
    "verified_on": "2026-12-10"
@@ -346,7 +357,7 @@
    "fingerprint": "355239e77e85",
    "label": "v:prop:matrix",
    "number": "19.8",
-   "page": "256",
+   "page": "266",
    "printed": "Proposition 19.8",
    "verified_fingerprint": "355239e77e85",
    "verified_on": "2026-12-10"
@@ -357,7 +368,7 @@
    "fingerprint": "fbd2ad063e5f",
    "label": "v:prop:ncall",
    "number": "22.8",
-   "page": "315",
+   "page": "325",
    "printed": "Proposition 22.8",
    "verified_fingerprint": "fbd2ad063e5f",
    "verified_on": "2026-12-10"
@@ -379,7 +390,7 @@
    "fingerprint": "aa5bd0463c84",
    "label": "v:thm:trate",
    "number": "21.6",
-   "page": "297",
+   "page": "307",
    "printed": "Theorem 21.6",
    "verified_fingerprint": "aa5bd0463c84",
    "verified_on": "2026-12-10"
@@ -390,7 +401,7 @@
    "fingerprint": "181f25bea31a",
    "label": "prop:ffmajor",
    "number": "16.2",
-   "page": "190",
+   "page": "191",
    "printed": "Proposition 16.2",
    "verified_fingerprint": "181f25bea31a",
    "verified_on": "2026-12-10"
@@ -401,7 +412,7 @@
    "fingerprint": "9ef26ea55dad",
    "label": "prop:ffcomp",
    "number": "16.1",
-   "page": "189",
+   "page": "190",
    "printed": "Proposition 16.1",
    "verified_fingerprint": "9ef26ea55dad",
    "verified_on": "2026-12-10"
@@ -434,7 +445,7 @@
    "fingerprint": "b5a049d0858b",
    "label": "v:thm:ncfourth",
    "number": "22.3",
-   "page": "310",
+   "page": "320",
    "printed": "Theorem 22.3",
    "verified_fingerprint": "b5a049d0858b",
    "verified_on": "2026-12-10"
@@ -445,7 +456,7 @@
    "fingerprint": "2e58a4c00832",
    "label": "v:thm:tforce",
    "number": "21.2",
-   "page": "294",
+   "page": "304",
    "printed": "Theorem 21.2",
    "verified_fingerprint": "2e58a4c00832",
    "verified_on": "2026-12-10"
@@ -478,7 +489,7 @@
    "fingerprint": "c572f4463727",
    "label": "prop:goldthorin",
    "number": "12.3",
-   "page": "137",
+   "page": "138",
    "printed": "Proposition 12.3",
    "verified_fingerprint": "c572f4463727",
    "verified_on": "2026-12-10"
@@ -489,7 +500,7 @@
    "fingerprint": "d4690d268b8c",
    "label": "thm:gradedk",
    "number": "20.20",
-   "page": "289",
+   "page": "299",
    "printed": "Theorem 20.20",
    "verified_fingerprint": "d4690d268b8c",
    "verified_on": "2026-12-10"
@@ -500,7 +511,7 @@
    "fingerprint": "bdcc1bac367f",
    "label": "prop:endpoint",
    "number": "12.6",
-   "page": "140",
+   "page": "141",
    "printed": "Proposition 12.6",
    "verified_fingerprint": "bdcc1bac367f",
    "verified_on": "2026-12-10"
@@ -511,7 +522,7 @@
    "fingerprint": "4e9def06d21e",
    "label": "prop:pointwise",
    "number": "12.8",
-   "page": "142",
+   "page": "143",
    "printed": "Proposition 12.8",
    "verified_fingerprint": "4e9def06d21e",
    "verified_on": "2026-12-10"
@@ -538,13 +549,24 @@
    "verified_fingerprint": "f9c4c625b8d5",
    "verified_on": "2026-12-10"
   },
+  "heine_form_hankel_criterion": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "a0ca0a439f90",
+   "label": "prop:hankelheine",
+   "number": "10.15",
+   "page": "121",
+   "printed": "Proposition 10.15",
+   "verified_fingerprint": "a0ca0a439f90",
+   "verified_on": "2026-12-14"
+  },
   "inert_constant_mertens_for_inert_primes": {
    "environment": "proposition",
    "file": "linnik_goldbach_book.tex",
    "fingerprint": "de2390f93fe9",
    "label": "v:prop:tCK",
    "number": "21.1",
-   "page": "294",
+   "page": "304",
    "printed": "Proposition 21.1",
    "verified_fingerprint": "de2390f93fe9",
    "verified_on": "2026-12-10"
@@ -555,7 +577,7 @@
    "fingerprint": "8dd941b3afcf",
    "label": "v:prop:sigstar",
    "number": "19.9",
-   "page": "258",
+   "page": "268",
    "printed": "Proposition 19.9",
    "verified_fingerprint": "8dd941b3afcf",
    "verified_on": "2026-12-10"
@@ -566,7 +588,7 @@
    "fingerprint": "97be34a435d5",
    "label": "thm:laplacek",
    "number": "14.4",
-   "page": "166",
+   "page": "167",
    "printed": "Theorem 14.4",
    "verified_fingerprint": "97be34a435d5",
    "verified_on": "2026-12-10"
@@ -599,7 +621,7 @@
    "fingerprint": "867655f78759",
    "label": "A:prop:bernstein",
    "number": "18.12",
-   "page": "225",
+   "page": "235",
    "printed": "Proposition 18.12",
    "verified_fingerprint": "867655f78759",
    "verified_on": "2026-12-10"
@@ -621,7 +643,7 @@
    "fingerprint": "22a36bb1bcb8",
    "label": "v:prop:laplace",
    "number": "20.3",
-   "page": "269",
+   "page": "279",
    "printed": "Proposition 20.3",
    "verified_fingerprint": "22a36bb1bcb8",
    "verified_on": "2026-12-10"
@@ -643,7 +665,7 @@
    "fingerprint": "140bd56956a2",
    "label": "A:thm:leak",
    "number": "18.31",
-   "page": "238",
+   "page": "248",
    "printed": "Theorem 18.31",
    "verified_fingerprint": "140bd56956a2",
    "verified_on": "2026-12-10"
@@ -654,7 +676,7 @@
    "fingerprint": "ca699236a760",
    "label": "A:prob:family",
    "number": "18.21",
-   "page": "231",
+   "page": "241",
    "printed": "Open Problem 18.21",
    "verified_fingerprint": "ca699236a760",
    "verified_on": "2026-12-10"
@@ -665,7 +687,7 @@
    "fingerprint": "ea578f7a5fee",
    "label": "chn:thm:ledger",
    "number": "18.5",
-   "page": "215",
+   "page": "225",
    "printed": "Theorem 18.5",
    "verified_fingerprint": "ea578f7a5fee",
    "verified_on": "2026-12-10"
@@ -698,7 +720,7 @@
    "fingerprint": "a70431fa568f",
    "label": "v:prop:tlimit",
    "number": "21.11",
-   "page": "302",
+   "page": "312",
    "printed": "Proposition 21.11",
    "verified_fingerprint": "a70431fa568f",
    "verified_on": "2026-12-10"
@@ -731,7 +753,7 @@
    "fingerprint": "9c7e11fbffb8",
    "label": "prop:ell73",
    "number": "11.2",
-   "page": "128",
+   "page": "129",
    "printed": "Proposition 11.2",
    "verified_fingerprint": "9c7e11fbffb8",
    "verified_on": "2026-12-10"
@@ -742,7 +764,7 @@
    "fingerprint": "c78f7416f1c3",
    "label": "v:prop:tladder",
    "number": "21.8",
-   "page": "298",
+   "page": "308",
    "printed": "Proposition 21.8",
    "verified_fingerprint": "c78f7416f1c3",
    "verified_on": "2026-12-10"
@@ -753,7 +775,7 @@
    "fingerprint": "00a7dbc0242f",
    "label": "v:lem:linniktype",
    "number": "20.8",
-   "page": "272",
+   "page": "282",
    "printed": "Lemma 20.8",
    "verified_fingerprint": "00a7dbc0242f",
    "verified_on": "2026-12-10"
@@ -764,7 +786,7 @@
    "fingerprint": "cc1f2d7d826d",
    "label": "A:cor:landau",
    "number": "18.32",
-   "page": "238",
+   "page": "248",
    "printed": "Corollary 18.32",
    "verified_fingerprint": "cc1f2d7d826d",
    "verified_on": "2026-12-10"
@@ -775,7 +797,7 @@
    "fingerprint": "9c5fc70d7efc",
    "label": "chn:prop:tail",
    "number": "18.6",
-   "page": "216",
+   "page": "226",
    "printed": "Proposition 18.6",
    "verified_fingerprint": "9c5fc70d7efc",
    "verified_on": "2026-12-10"
@@ -786,7 +808,7 @@
    "fingerprint": "08d87f8ddf53",
    "label": "thm:meansquare",
    "number": "15.2",
-   "page": "179",
+   "page": "180",
    "printed": "Theorem 15.2",
    "verified_fingerprint": "08d87f8ddf53",
    "verified_on": "2026-12-10"
@@ -808,7 +830,7 @@
    "fingerprint": "f6273423553c",
    "label": "v:conj:nc",
    "number": "22.1",
-   "page": "307",
+   "page": "317",
    "printed": "Conjecture 22.1",
    "verified_fingerprint": "f6273423553c",
    "verified_on": "2026-12-10"
@@ -819,7 +841,7 @@
    "fingerprint": "dd43de502eb4",
    "label": "v:thm:ncK3",
    "number": "22.2",
-   "page": "308",
+   "page": "318",
    "printed": "Theorem 22.2",
    "verified_fingerprint": "dd43de502eb4",
    "verified_on": "2026-12-10"
@@ -830,7 +852,7 @@
    "fingerprint": "079656fd6686",
    "label": "chn:thm:link1",
    "number": "18.1",
-   "page": "208",
+   "page": "218",
    "printed": "Theorem 18.1",
    "verified_fingerprint": "079656fd6686",
    "verified_on": "2026-12-10"
@@ -841,7 +863,7 @@
    "fingerprint": "cbc27bd4d076",
    "label": "thm:onesided",
    "number": "12.11",
-   "page": "148",
+   "page": "149",
    "printed": "Theorem 12.11",
    "verified_fingerprint": "cbc27bd4d076",
    "verified_on": "2026-12-10"
@@ -852,10 +874,21 @@
    "fingerprint": "dfa9350bd3f6",
    "label": "v:prop:tgap",
    "number": "21.3",
-   "page": "295",
+   "page": "305",
    "printed": "Proposition 21.3",
    "verified_fingerprint": "dfa9350bd3f6",
    "verified_on": "2026-12-10"
+  },
+  "persistent_excess_of_primes_on_windows": {
+   "environment": "proposition",
+   "file": "linnik_goldbach_book.tex",
+   "fingerprint": "18ad8631fdae",
+   "label": "prop:excess",
+   "number": "16.6",
+   "page": "198",
+   "printed": "Proposition 16.6",
+   "verified_fingerprint": "18ad8631fdae",
+   "verified_on": "2026-12-14"
   },
   "polya_components_entire_order_one": {
    "environment": "lemma",
@@ -918,7 +951,7 @@
    "fingerprint": "e0b54be71783",
    "label": "v:prop:tinert",
    "number": "21.9",
-   "page": "300",
+   "page": "310",
    "printed": "Proposition 21.9",
    "verified_fingerprint": "e0b54be71783",
    "verified_on": "2026-12-10"
@@ -929,7 +962,7 @@
    "fingerprint": "d8cb0da15ecc",
    "label": "v:prop:ncpairs",
    "number": "22.5",
-   "page": "311",
+   "page": "321",
    "printed": "Proposition 22.5",
    "verified_fingerprint": "d8cb0da15ecc",
    "verified_on": "2026-12-10"
@@ -940,7 +973,7 @@
    "fingerprint": "6792f3535942",
    "label": "A:prop:pring",
    "number": "18.14",
-   "page": "229",
+   "page": "239",
    "printed": "Proposition 18.14",
    "verified_fingerprint": "6792f3535942",
    "verified_on": "2026-12-10"
@@ -951,7 +984,7 @@
    "fingerprint": "0e1d60d1b888",
    "label": "A:cor:band",
    "number": "18.9",
-   "page": "223",
+   "page": "233",
    "printed": "Corollary 18.9",
    "verified_fingerprint": "0e1d60d1b888",
    "verified_on": "2026-12-10"
@@ -962,7 +995,7 @@
    "fingerprint": "6fa336b8c51c",
    "label": "A:prop:stieltjes",
    "number": "18.8",
-   "page": "223",
+   "page": "233",
    "printed": "Proposition 18.8",
    "verified_fingerprint": "6fa336b8c51c",
    "verified_on": "2026-12-10"
@@ -973,7 +1006,7 @@
    "fingerprint": "e10fd97a17ec",
    "label": "A:prop:ms",
    "number": "18.10",
-   "page": "223",
+   "page": "233",
    "printed": "Proposition 18.10",
    "verified_fingerprint": "e10fd97a17ec",
    "verified_on": "2026-12-10"
@@ -1017,7 +1050,7 @@
    "fingerprint": "f9d1ffdc3791",
    "label": "prob:short",
    "number": "23.7",
-   "page": "323",
+   "page": "333",
    "printed": "Open Problem 23.7",
    "verified_fingerprint": "f9d1ffdc3791",
    "verified_on": "2026-12-10"
@@ -1028,7 +1061,7 @@
    "fingerprint": "77a0cda3e8f9",
    "label": "prop:sign",
    "number": "12.4",
-   "page": "138",
+   "page": "139",
    "printed": "Proposition 12.4",
    "verified_fingerprint": "77a0cda3e8f9",
    "verified_on": "2026-12-10"
@@ -1039,7 +1072,7 @@
    "fingerprint": "bfe33e4494be",
    "label": "v:thm:signedlandau",
    "number": "20.4",
-   "page": "269",
+   "page": "279",
    "printed": "Theorem 20.4",
    "verified_fingerprint": "bfe33e4494be",
    "verified_on": "2026-12-10"
@@ -1061,7 +1094,7 @@
    "fingerprint": "f96ac41dc699",
    "label": "v:prop:sharpR",
    "number": "20.5",
-   "page": "270",
+   "page": "280",
    "printed": "Proposition 20.5",
    "verified_fingerprint": "f96ac41dc699",
    "verified_on": "2026-12-10"
@@ -1083,7 +1116,7 @@
    "fingerprint": "88ff616c944e",
    "label": "thm:ternaryequiv",
    "number": "14.3",
-   "page": "165",
+   "page": "166",
    "printed": "Theorem 14.3",
    "verified_fingerprint": "88ff616c944e",
    "verified_on": "2026-12-10"
@@ -1094,7 +1127,7 @@
    "fingerprint": "a43afac98a37",
    "label": "prop:ternarydecomp",
    "number": "14.1",
-   "page": "162",
+   "page": "163",
    "printed": "Proposition 14.1",
    "verified_fingerprint": "a43afac98a37",
    "verified_on": "2026-12-10"
@@ -1105,7 +1138,7 @@
    "fingerprint": "70aa97b00c8e",
    "label": "cor:ternaryfujii",
    "number": "14.2",
-   "page": "162",
+   "page": "163",
    "printed": "Corollary 14.2",
    "verified_fingerprint": "70aa97b00c8e",
    "verified_on": "2026-12-10"
@@ -1160,7 +1193,7 @@
    "fingerprint": "372e6a71e4e4",
    "label": "prob:background",
    "number": "23.3",
-   "page": "322",
+   "page": "332",
    "printed": "Open Problem 23.3",
    "verified_fingerprint": "372e6a71e4e4",
    "verified_on": "2026-12-10"
@@ -1171,7 +1204,7 @@
    "fingerprint": "2384326c7730",
    "label": "v:thm:thorinRH",
    "number": "20.17",
-   "page": "281",
+   "page": "291",
    "printed": "Theorem 20.17",
    "verified_fingerprint": "2384326c7730",
    "verified_on": "2026-12-10"
@@ -1182,7 +1215,7 @@
    "fingerprint": "2a59c2998206",
    "label": "v:prop:chowla",
    "number": "20.19",
-   "page": "282",
+   "page": "292",
    "printed": "Proposition 20.19",
    "verified_fingerprint": "2a59c2998206",
    "verified_on": "2026-12-10"
@@ -1215,7 +1248,7 @@
    "fingerprint": "7908785d35c0",
    "label": "v:thm:ttcm",
    "number": "21.5",
-   "page": "297",
+   "page": "307",
    "printed": "Theorem 21.5",
    "verified_fingerprint": "7908785d35c0",
    "verified_on": "2026-12-10"
@@ -1226,7 +1259,7 @@
    "fingerprint": "19104d3bd674",
    "label": "v:thm:tsharp",
    "number": "21.4",
-   "page": "295",
+   "page": "305",
    "printed": "Theorem 21.4",
    "verified_fingerprint": "19104d3bd674",
    "verified_on": "2026-12-10"
@@ -1237,7 +1270,7 @@
    "fingerprint": "99f096bae2b3",
    "label": "prop:twist",
    "number": "13.1",
-   "page": "153",
+   "page": "154",
    "printed": "Proposition 13.1",
    "verified_fingerprint": "99f096bae2b3",
    "verified_on": "2026-12-10"
@@ -1259,7 +1292,7 @@
    "fingerprint": "3caa61bbb604",
    "label": "v:prop:nckappa",
    "number": "22.7",
-   "page": "312",
+   "page": "322",
    "printed": "Proposition 22.7",
    "verified_fingerprint": "3caa61bbb604",
    "verified_on": "2026-12-10"
@@ -1270,7 +1303,7 @@
    "fingerprint": "572f4762e88f",
    "label": "v:thm:K6",
    "number": "20.7",
-   "page": "271",
+   "page": "281",
    "printed": "Theorem 20.7",
    "verified_fingerprint": "572f4762e88f",
    "verified_on": "2026-12-10"
@@ -1292,7 +1325,7 @@
    "fingerprint": "c4dfcfb51a99",
    "label": "A:thm:recovery",
    "number": "18.28",
-   "page": "235",
+   "page": "245",
    "printed": "Theorem 18.28",
    "verified_fingerprint": "c4dfcfb51a99",
    "verified_on": "2026-12-10"
@@ -1303,7 +1336,7 @@
    "fingerprint": "601218c42223",
    "label": "A:thm:growth",
    "number": "18.26",
-   "page": "233",
+   "page": "243",
    "printed": "Theorem 18.26",
    "verified_fingerprint": "601218c42223",
    "verified_on": "2026-12-10"
@@ -1314,7 +1347,7 @@
    "fingerprint": "435594b2ff45",
    "label": "A:prop:wpos",
    "number": "18.25",
-   "page": "233",
+   "page": "243",
    "printed": "Proposition 18.25",
    "verified_fingerprint": "435594b2ff45",
    "verified_on": "2026-12-10"
@@ -1325,7 +1358,7 @@
    "fingerprint": "d18694f9e4cd",
    "label": "A:cor:criterion",
    "number": "18.27",
-   "page": "234",
+   "page": "244",
    "printed": "Corollary 18.27",
    "verified_fingerprint": "d18694f9e4cd",
    "verified_on": "2026-12-10"
@@ -1336,7 +1369,7 @@
    "fingerprint": "76f4be102994",
    "label": "A:prop:wform",
    "number": "18.24",
-   "page": "232",
+   "page": "242",
    "printed": "Proposition 18.24",
    "verified_fingerprint": "76f4be102994",
    "verified_on": "2026-12-10"
@@ -1358,7 +1391,7 @@
    "fingerprint": "1610ed0c9c78",
    "label": "v:cor:xiGGC",
    "number": "20.18",
-   "page": "281",
+   "page": "291",
    "printed": "Corollary 20.18",
    "verified_fingerprint": "1610ed0c9c78",
    "verified_on": "2026-12-10"
@@ -1375,10 +1408,17 @@
    "verified_on": "2026-12-10"
   }
  },
- "updated": "2026-12-10",
+ "updated": "2026-12-14",
  "zenodo": {
   "concept_doi": "10.5281/zenodo.25070598",
   "doi": "10.5281/zenodo.25070599",
+  "draft": {
+   "doi": "10.5281/zenodo.25196491",
+   "html": "https://zenodo.org/deposit/25196491",
+   "id": 25196491,
+   "reserved_on": "2026-12-14",
+   "version": "1.1.0"
+  },
   "html": "https://zenodo.org/records/25070599",
   "latest_id": 25070599,
   "tag": "v1.0.0",

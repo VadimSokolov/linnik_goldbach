@@ -3023,6 +3023,29 @@ $-163$, planted & $0.9916$ & $-6.1\cdot10^{-3}$ & $-6.8\cdot10^{-3}$ & $-7.3\cdo
 
 Table \ref{tab:hankel} (script \texttt{hankel\_test.py}, coefficients by Cauchy integrals at $40$ digits) shows the criterion at work. For the four characters the matrices $H_n'$ are positive definite as far as the precision reaches. For the test we replaced $\sigma_k$ by $\sigma_k+(-1)^k\delta^{-2k}$ with $\delta=0.45$, the moments that $L(s,\chi)$ would have with an extra real zero at $0.95$. For $D=-3$, whose lowest ordinate is $8.04$, the planted zero is the nearest one and the first entry $\sigma_3$ is already negative. For $D=-163$ the lowest ordinate $0.2029$ is nearer than the planted zero: $\sigma_3$ stays positive, the sign test of Proposition \ref{prop:lcumulants} sees nothing, and the $2\times2$ matrix $H_1'$ detects it, exactly as part (iii) predicts with $n_T=1$.
 
+The Hankel criterion is a determinant method in the sense of Bombieri and Pila \cite{BombieriPila,BloomLichtman}, with the zeros in place of integer points. Write the distinct atoms of $\mu$ as $a_1>a_2>\dots$, with masses $m_k\ge1$; the positive atoms are $1/\gamma^2$ for the distinct ordinates in increasing order, and a real zero adds an atom $-1/\delta^2$.
+
+\begin{proposition}[Heine form]\label{prop:hankelheine}
+\begin{enumerate}[label=(\roman*)]
+\item For every $n\ge0$,
+\[
+\det H_n'=\sum_{k_0<k_1<\dots<k_n}\ \prod_{r=0}^nm_{k_r}a_{k_r}^3\prod_{0\le r<s\le n}(a_{k_r}-a_{k_s})^2 ,
+\]
+the sum running over all sets of $n+1$ distinct atoms, and the series converges absolutely.
+\item If the nonreal zeros of $L(s,\chi)$ are on the critical line and it has no real zero in $(\frac12,1)$, then every term is nonnegative and
+\[
+\det H_{m-1}'\ \ge\ \prod_{k=1}^ma_k^3\prod_{1\le i<j\le m}(a_i-a_j)^2>0\qquad(m\ge1),
+\]
+where $a_k=\gamma_k^{-2}$ for the $m$ lowest distinct ordinates. So all leading principal minors of $H_n'$ are bounded below by an explicit function of the $n+1$ lowest ordinates.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+For a finite truncation $\mu_K$ of $\mu$ to the atoms $a_1,\dots,a_K$ (and any atoms on the negative half line), $H_n'(\mu_K)=V^{\mathsf T}WV$ with $V_{k,i}=a_k^i$ for $0\le i\le n$ and $W=\operatorname{diag}(m_ka_k^3)$. The Cauchy and Binet formula expands $\det V^{\mathsf T}WV$ as the sum over $(n+1)$ element sets of rows of $\prod m_ka_k^3$ times the square of the Vandermonde determinant $\prod_{r<s}(a_{k_s}-a_{k_r})$. As $K\to\infty$ the entries of $H_n'(\mu_K)$ converge to those of $H_n'$, because $\sum_km_k|a_k|^3<\infty$ and the atoms are bounded, by $\gamma_1^{-2}$ and the finitely many $\delta_i^{-2}$; the determinant is continuous, and the partial sums of the series increase in absolute value to a finite limit bounded by $\big(\sum_km_k|a_k|^3\max(1,|a_k|)^{2n}\big)^{n+1}$. Part (ii) follows because without a real zero every $a_k$ is positive, and a sum of nonnegative terms is at least any one of them; the leading principal minor of order $m$ of $H_n'$ is $\det H_{m-1}'$.
+\end{proof}
+
+The dictionary with Bloom and Lichtman's account of Bombieri and Pila is exact. Their determinant of monomials at points on a short arc is our Vandermonde factor, and their Lemma 6, which bounds it by a product of differences, is the reason for the remark above that the price is precision: the high ordinates put the atoms $1/\gamma^2$ close to $0$, the differences are small, and the eigenvalues of $H_n'$ decay geometrically, as Table \ref{tab:hankel} shows. Their integrality step, a nonzero integer has absolute value at least $1$, becomes a sign condition: a nonnegative sum of squared Vandermondes weighted by $a^3$ is at least its largest term. Their auxiliary curve through all the points of an arc is the polynomial $p(y)=\prod_{j\le n_T}(1-\gamma_j^2y)$ in the proof of Theorem \ref{thm:hankel}(iii), which vanishes at the low atoms and leaves only the negative atom and a small tail. Proposition \ref{prop:hankelheine}(ii) reduces the digits half of the problem below to explicit information on the lowest ordinates. If the nonreal zeros are on the line and there is no real zero, the minors of $H_n'$ are at least the explicit products $D_m$ of the proposition. So $d(q)$ digits with $10^{-d(q)}$ well below $\min_{m\le n+1}D_m$, divided by the perturbation factor $m(m\sigma_3)^{m-1}$ of an $m\times m$ determinant, suffice to see positivity when it holds. In the scaling of Table \ref{tab:hankel}, with $\sigma_k$ multiplied by $\gamma_1^{2k}$, the atoms become $(\gamma_1/\gamma_k)^2$; if the low ordinates are roughly evenly spaced these are about $k^{-2}$, the Vandermonde factor is about $\prod_{i<j\le m}i^{-4}$, and $\log(1/D_m)$ is of order $m^2\log m$. So heuristically $d(q)$ is of order $n(q)^2\log n(q)$, about $(\log q)^2\log\log q$ digits if $n(q)$ is of order $\log q$, and this growth, not the size of $n(q)$, is what limits the criterion in practice.
+
 In the language of the book, GRH with no exceptional zero for $\chi$ is the statement that $(\sigma_{k+2})_{k\ge0}$ is a Stieltjes moment sequence, and GRH for the nonreal zeros alone is the statement that it is a Hamburger moment sequence. The exceptional zero is the difference between the two moment problems.
 
 \begin{problem}
@@ -4644,7 +4667,7 @@ Find the second order behaviour in Theorem \ref{thm:msgrowth}. If the supremum $
 
 \chapter{Goldbach over $\mathbb F_2[t]$, Where RH Is a Theorem}\label{ch:ff}
 
-The thesis of this book is that zeros do not reach binary Goldbach: RH and GRH control Goldbach counts on average, in progressions and with exceptions, but the minor arcs of the binary problem are untouched. The polynomial ring $\mathbb F_q[t]$ is the place to test the thesis, because there the Riemann Hypothesis is a theorem. The zeta function of $\mathbb F_q[t]$ has no zeros at all, and the Dirichlet $L$ functions are polynomials whose roots satisfy Weil's bound. Yet the binary Goldbach problem in $\mathbb F_q[t]$ is open for fixed $q$. This chapter sets up the problem for $q=2$, computes the representation numbers of every polynomial of degree at most $23$ by a Walsh and Hadamard transform, identifies the major arcs as the characters of low linear complexity, and measures the minor arc barrier exactly.
+The thesis of this book is that zeros do not reach binary Goldbach: RH and GRH control Goldbach counts on average, in progressions and with exceptions, but the minor arcs of the binary problem are untouched. The polynomial ring $\mathbb F_q[t]$ is the place to test the thesis, because there the Riemann Hypothesis is a theorem. The zeta function of $\mathbb F_q[t]$ has no zeros at all, and the Dirichlet $L$ functions are polynomials whose roots satisfy Weil's bound. Yet the binary Goldbach problem in $\mathbb F_q[t]$ is open for $q=2$ and for small $q$. This chapter sets up the problem for $q=2$, computes the representation numbers of every polynomial of degree at most $23$ by a Walsh and Hadamard transform, identifies the major arcs as the characters of low linear complexity, and measures the minor arc barrier exactly. For odd $q$ large in terms of its characteristic the problem was solved by Sawin and Shusterman, and Sections \ref{sec:ffsawin} to the end read their proof, in the short form found by Lichtman in December 2026, as an inventory of what has to be added to RH.
 
 \section{Primes and zeros in $\mathbb F_q[t]$}
 
@@ -4660,7 +4683,7 @@ For a modulus $g\in\mathcal A$ and a Dirichlet character $\chi$ modulo $g$, the 
 \end{equation}
 for nontrivial $\chi$. In the language of Chapter \ref{ch:fields} the Thorin measure of each $L(u,\chi)$ is a finite union of arithmetic progressions of atoms: if $\sqrt q\,\e^{i\theta_j}$ are the inverse roots of modulus $\sqrt q$ ($\chi$ primitive, after removing the factor $1-u$ that every even character, and so every character when $q=2$, carries), the zeros in $s$ lie at $\frac12+i(\theta_j+2\pi k)/\log q$, and the atoms are at $((\theta_j+2\pi k)/\log q)^2$, $k\in\Z$. RH for $\mathbb F_q[t]$ says that all of them are real and nonnegative. It is a theorem, and the Thorin property holds.
 
-\section{The problem}
+\section{The problem}\label{sec:ffproblem}
 
 For $q=2$ every nonzero polynomial is monic. Given $f$ of degree $n\ge2$, let
 \[
@@ -4674,7 +4697,7 @@ For admissible $f$, that is $t(t+1)\mid f$, the heuristic of Hardy and Littlewoo
 \[
 E(f)=\frac{I_n\,I_{<n}}{2^n}\,\fS(f),\qquad \fS(f)=\prod_{\pi\mid f}\frac{|\pi|}{|\pi|-1}\prod_{\pi\nmid f}\frac{|\pi|(|\pi|-2)}{(|\pi|-1)^2},
 \]
-with $I_{<n}=\sum_{d<n}I_d$ and the products over primes $\pi$. The factor at $\pi$ is the probability that $P\not\equiv0$ and $f-P\not\equiv0\bmod\pi$, divided by the product of the two probabilities, exactly as in the integer case; the factor vanishes at $|\pi|=2$ unless $\pi\mid f$. Bender and Pollack \cite{BenderPollack} proved the asymptotic $r\sim E$ in a slightly different normalisation when $q$ is large compared with $n$, and Bender \cite{Bender} that every monic polynomial of degree $n\ge2$ is a sum of two monic primes when $q$ is odd and large enough in terms of $n$. For fixed $q$ and $n\to\infty$ the binary problem is open, as it is over $\Z$. The ternary problem, a sum of three irreducibles, was settled by Hayes \cite{Hayes66}.
+with $I_{<n}=\sum_{d<n}I_d$ and the products over primes $\pi$. The factor at $\pi$ is the probability that $P\not\equiv0$ and $f-P\not\equiv0\bmod\pi$, divided by the product of the two probabilities, exactly as in the integer case; the factor vanishes at $|\pi|=2$ unless $\pi\mid f$. Bender and Pollack \cite{BenderPollack} proved the asymptotic $r\sim E$ in a slightly different normalisation when $q$ is large compared with $n$, and Bender \cite{Bender} that every monic polynomial of degree $n\ge2$ is a sum of two monic primes when $q$ is odd and large enough in terms of $n$. For fixed $q$ and $n\to\infty$ the problem is open when $q$ is even or small, as it is over $\Z$; for odd $q$ large in terms of its characteristic it is a theorem of Sawin and Shusterman (Theorem \ref{thm:sawin}). The ternary problem, a sum of three irreducibles, was settled by Hayes \cite{Hayes66}.
 
 \section{The computation}
 
@@ -4800,9 +4823,250 @@ while the mean main term over admissible $f$ is $6.98\cdot10^4$. The bound misse
 \]
 against a main term of $7.0\cdot10^9$ times a singular series of order one: a factor of ten to spare. The third prime buys Parseval, exactly as over $\Z$; the ternary theorem over $\mathbb F_q[t]$ is Hayes's \cite{Hayes66}.
 
-\section{What the model shows}
+\section{Large odd $q$: what the proof adds to RH}\label{sec:ffsawin}
 
-In $\mathbb F_2[t]$ every hypothesis about zeros that one could wish for is true. RH holds for $\zeta_{\mathcal A}$ trivially and for every Dirichlet $L$ function by Weil, the major arcs are evaluated to within square root error by Proposition \ref{prop:ffmajor}, and at degree $23$ the minor arcs show square root cancellation numerically, with constant $0.60$. The binary count is then predicted to within two percent by the major arcs alone, and every admissible polynomial of degree $4$ to $23$ is a sum of two primes, and at degree $23$ every $r(f)$ is at least $0.99\,E(f)$. And still the binary problem is open, because the only way from pointwise minor arc bounds to the representation number passes through $\sum_u|\hat B(u)|$, which loses a factor that grows like a power of $n=\log_2|f|$ ($9.0$ at $n=23$), the analogue of the loss of a power of $\log N$ over $\Z$. The model isolates the minor arc barrier of Chapter \ref{ch:zeros} from every other difficulty: zeros are fully controlled, and they are not enough.
+For odd $q$ that is large in terms of its characteristic the problem is no longer open. Sawin and Shusterman \cite{SawinShusterman} proved the twin prime asymptotic in $\mathbb F_q[T]$ for every odd $q$ that is large in terms of its characteristic $p$, with a power saving, and noted that the same proof gives the binary Goldbach problem and more general linear forms in primes. On 12 December 2026 Lichtman \cite{LichtmanFqT} posted a six page proof of the twin prime case of the same theorem, not yet refereed. Both proofs are worth reading against the thesis of this chapter, because in them RH is a theorem from the start and the work lies elsewhere.
+
+Write $\mathcal M_n$ for the monic polynomials of degree $n$, $\Lam(P^a)=\deg P$ for a monic irreducible $P$, and
+\[
+\fS_q(h)=\prod_{P\mid h}\frac1{1-|P|^{-1}}\prod_{P\nmid h}\Big(1-\frac1{(|P|-1)^2}\Big).
+\]
+
+\begin{theorem}[Sawin and Shusterman; Lichtman]\label{thm:sawin}
+Let $q$ be a power of an odd prime $p$ with $q>(600\,\e\,p)^2$. There is $c=c_q>0$ such that, uniformly for $0\ne h\in\mathbb F_q[T]$ with $\deg h<n$,
+\[
+\sum_{F\in\mathcal M_n}\Lam(F)\Lam(F+h)=\fS_q(h)\,q^n+O_q\big(q^{(1-c)n}\big).
+\]
+\end{theorem}
+
+The hypothesis and the uniformity in $h$ are those of Lichtman's preprint; Sawin and Shusterman's Theorem 1.1 assumes only $q>685090\,p^2$, a weaker condition, and gives the asymptotic for each fixed $h$ with a power saving depending on $q$, and Lichtman cites Gou, Wang and Xu \cite{GouWangXu} for an error $q^{23n/24}$. The local factors are those of $\fS(f)$ in Section \ref{sec:ffproblem}, and the binary Goldbach count $\sum_F\Lam(F)\Lam(N-F)$ has the same local factors with $h$ replaced by $N$: at $P\mid N$ the conditions $P\nmid F$ and $P\nmid N-F$ coincide, and at $P\nmid N$ they exclude two residues.
+
+Lichtman's proof has four parts, and each has a counterpart in this book.
+
+\paragraph{The divisor switch.} Write $\Lam(F)=-\sum_{C\mid F}\mu(C)\deg C$ and $F=CB$. Then
+\[
+\sum_{F\in\mathcal M_n}\Lam(F)\Lam(F+h)=-\sum_{j=1}^nj\sum_{\substack{C\in\mathcal M_j\\(C,h)=1}}\mu(C)\sum_{\substack{B\in\mathcal M_{n-j}\\(B,h)=1}}\Lam(h+CB),
+\]
+and the inner sum counts primes in the progression $G\equiv h\bmod C$. The proof splits at $J=\lfloor101n/200\rfloor$, just beyond $n/2$. Over $\Z$ the same identity holds with $\Lam=-\mu\star\log$, and the split is the familiar one into type I sums with divisors up to $x^{1/2+\eta}$ and the rest.
+
+\paragraph{The singular series as a residue.} If the inner sums were exactly $q^{n-j}\cdot q^j/\varphi(C)=q^n/\varphi(C)$, the main term would be $-q^n\sum_jj\sum_C\mu(C)/\varphi(C)$, the derivative at $z=1$ of a generating function. Proposition \ref{prop:ffresidue} evaluates it, in both settings.
+
+\paragraph{Short divisors: two residue classes and a pole.} For $\deg C=m\le J$ the inner sum needs primes of degree $n$ in a progression to a modulus of degree $m$ larger than $n/2$, with error $q^{(1-\delta)(n-m)}$. This is level of distribution beyond one half, and Weil's theorem does not give it: \eqref{eq:weil} bounds each character sum by $(\deg g)q^{n/2}$, which exceeds the main term $q^{n-m}$ as soon as $m>n/2$. Lichtman obtains square root cancellation in the length $q^{n-m}$ of the progression rather than in $q^n$, by applying Deligne's theorem \cite{DeligneWeilII} to a variety of dimension $D=n-m$, the cover of the space of $F\equiv a\bmod C$ by ordered roots, in a family over a curve that interpolates between two residue classes $a$ and $b$. Cohomology above the middle degree is the same for both classes, so it cancels in the difference, and the remaining eigenvalues have weight at most $D+1$. Lemma \ref{lem:ffpole} turns this into a bound for each eigenvalue, and a bound for the total multiplicity by the Betti numbers of an intersection of quadrics completes the estimate.
+
+\paragraph{Long divisors: parity broken.} For $\deg C>J$ the proof needs cancellation in $\mu$ along progressions to large moduli in short ranges, which is a parity problem. In odd characteristic Pellet's formula $\mu(f)=(-1)^{\deg f}\eta_q(\operatorname{disc}f)$ expresses $\mu$ as a quadratic character of the discriminant. Writing the variable polynomial as $W=r+s^p$, the derivative depends only on $r$, the discriminant factors through resultants with the derivative, and $\mu$ becomes a product of quadratic characters of $s$ modulo the primes dividing the derivative. Short sums of such products are then compared with complete sums by the method of Sawin and Shusterman \cite{SawinShustermanShort}.
+
+\section{The singular series as a residue}
+
+\begin{proposition}\label{prop:ffresidue}
+\begin{enumerate}[label=(\roman*)]
+\item In $\mathbb F_q[T]$, for $0\ne h$ let $A_h(z)=\sum_{(C,h)=1}\mu(C)\varphi(C)^{-1}z^{\deg C}$ over monic $C$. Then $A_h(z)=(1-z)H_h(z)$, where
+\[
+H_h(z)=\prod_{P\mid h}\frac1{1-z^{\deg P}/|P|}\prod_{P\nmid h}\frac{1-z^{\deg P}/(|P|-1)}{1-z^{\deg P}/|P|}
+\]
+is holomorphic in $|z|<q$, and $\sum_{j\ge1}j[z^j]A_h(z)=A_h'(1)=-H_h(1)=-\fS_q(h)$.
+\item In $\Z$, for $h\ne0$ let $A_h(s)=\sum_{(c,h)=1}\mu(c)\varphi(c)^{-1}c^{-s}$. Then $A_h(s)=H_h(s)/\zeta(1+s)$, where
+\[
+H_h(s)=\prod_{p\mid h}\frac1{1-p^{-1-s}}\prod_{p\nmid h}\frac{1-p^{-s}/(p-1)}{1-p^{-1-s}}
+\]
+is holomorphic in $\operatorname{Re}s>-1$, and $A_h'(0)=H_h(0)=\fS(h)$, the singular series of the twin prime problem, which vanishes for odd $h$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+By unique factorisation $A_h$ is the Euler product of $1-z^{\deg P}/(|P|-1)$ over $P\nmid h$, and $\prod_P(1-z^{\deg P}/|P|)^{-1}=\sum_F(z/q)^{\deg F}=\sum_\nu q^\nu(z/q)^\nu=(1-z)^{-1}$; dividing gives (i). At $P\nmid h$ the factor of $H_h$ is $1-w/(|P|(|P|-1)(1-w/|P|))$ with $w=z^{\deg P}$, which is $1+O(|P|^{-2}|w|)$, and the number of $P$ of degree $d$ is at most $q^d/d$, so the product converges for $|z|<q$. At $z=1$ the factor is $|P|(|P|-2)/(|P|-1)^2=1-(|P|-1)^{-2}$, which gives $H_h(1)=\fS_q(h)$, and $A_h'(1)=-H_h(1)$ because $A_h=(1-z)H_h$. Part (ii) is the same computation with $z^{\deg P}$ replaced by $p^{-s}$ and $(1-z)^{-1}$ by $\zeta(1+s)$; near $s=0$, $1/\zeta(1+s)=s+O(s^2)$.
+\end{proof}
+
+The two halves differ in one respect, and it is the subject of this book. In $\mathbb F_q[T]$ the zeta function $\zeta_{\mathcal A}=1/(1-z)$ has no zeros, so $1/\zeta_{\mathcal A}=1-z$ is a polynomial, $A_h$ is holomorphic in $|z|<q$ and the coefficients $[z^j]A_h$ decay like $q^{-j(1-\varepsilon)}$: the tail of the main term beyond the split point $J$ is negligible with no hypothesis. Over $\Z$ the factor $1/\zeta(1+s)$ has poles at $s=\rho-1$, and the tail $\sum_{c>y}\mu(c)\log c/\varphi(c)$ decays like $y^{-1/2+\varepsilon}$ under RH (see the proof of Theorem \ref{thm:zsplit}), while unconditionally one knows only $\exp(-c(\log y)^{3/5}(\log\log y)^{-1/5})$. A numerical check of (i): for $q=3$ and $h=1$ the partial sums $\sum_{j\le J}j[z^j]A_1$ at $J=10,20,30$ are $-0.396232$, $-0.39610429297$ and $-0.396104281654$, against $-\fS_3(1)=-0.396104281655$.
+
+\section{The pole argument is Landau's theorem}
+
+\begin{lemma}[Pole argument]\label{lem:ffpole}
+Let $\alpha_1,\dots,\alpha_r$ be distinct nonzero complex numbers and $c_1,\dots,c_r$ nonzero. If the power series $\sum_{s\ge1}\big(\sum_ic_i\alpha_i^s\big)z^s$ converges for $|z|<R$, then $|\alpha_i|\le1/R$ for every $i$.
+\end{lemma}
+
+\begin{proof}
+For small $|z|$ the series equals $\sum_ic_i\alpha_iz/(1-\alpha_iz)$, a rational function with a simple pole of residue $-c_i/\alpha_i\ne0$ at each $1/\alpha_i$, since the $\alpha_i$ are distinct. A power series converging in $|z|<R$ is holomorphic there, so no pole lies in that disc.
+\end{proof}
+
+In Lichtman's proof the coefficients are the differences $S_a(s)-S_b(s)$ of prime counts in two classes over $\mathbb F_{q^s}$, the $\alpha_i$ are Frobenius eigenvalues, and Deligne's theorem gives $|S_a(s)-S_b(s)|\le C\,q^{s(D+1)/2}$ for every $s$ with a constant $C$ that is not controlled. The lemma removes $C$: every eigenvalue that survives in the difference has $|\alpha_i|\le q^{(D+1)/2}$, and then at $s=1$ the difference is at most $\sum_i|c_i|\,q^{(D+1)/2}$. This is Landau's theorem in the form used throughout this book, with $q^s$ for $x$ and an eigenvalue for $x^\rho$: a bound valid at every scale, with any constant, forces the singularities into a half plane (Theorems \ref{thm:laplacek} and \ref{thm:windowed}). It is also Linnik's device of comparing two residue classes, which this book uses for the twisted counts $M_\chi$ of Chapter \ref{ch:progressions}.
+
+The difference between the two settings is the last step. In $\mathbb F_q[T]$ the explicit formula is a finite sum, and its total multiplicity $\sum_i|c_i|$ is bounded by Betti numbers, here by $n\,2^{D+5n+2}$ (the exponent as quoted from \cite{LichtmanFqT}, not checked here), which is $q^{O(n/\log q)}$ and harmless for large $q$. Over $\Z$ the explicit formula has infinitely many terms, $\sum_\rho|x^\rho/\rho|$ diverges, and the truncation at height $T$ costs $x/T$. Large $q$ plays the role of an $x^\varepsilon$ that no integer argument provides.
+
+\section{Four Stepanovs in Thorin form}\label{sec:fourstepanov}
+
+Stepanov's method, in the form Bombieri gave it for curves, has two halves: an auxiliary object with high multiplicity at every point to be counted gives an upper bound, and an argument of Landau type turns upper bounds into the location of the zeros. Section \ref{A:sec:stepanov} of Section \ref{ch:alpogeA} read Alp\"oge's proof through this dictionary, with Pringsheim's theorem as the finite field form of the Landau half (Proposition \ref{A:prop:pring}), and Section \ref{ch:latent} read the lower bound step as a model with latent classes (Lemma \ref{lat:lem:classes}). In December 2026 two more arguments joined the list. OpenAI's manuscript on the extended Riemann hypothesis \cite{OpenAIERH} is modelled explicitly on Bombieri's version of Stepanov, with a tensor in place of a determinant; we have read its introduction and outline, not its proofs. Lichtman's proof of Theorem \ref{thm:sawin} keeps only the Landau half. Table \ref{tab:fourstepanov} sets the four side by side.
+
+\begin{table}[ht]
+\centering\footnotesize
+\caption{Four arguments of Stepanov type. The Alp\"oge, OpenAI and Lichtman columns describe proofs that have not been refereed; for OpenAI's manuscript the entries follow its introduction and outline only and have not been checked against its proofs.}\label{tab:fourstepanov}
+\renewcommand{\arraystretch}{1.12}\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.155\linewidth}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.19\linewidth}>{\raggedright\arraybackslash}p{0.2\linewidth}>{\raggedright\arraybackslash}p{0.165\linewidth}}
+\toprule
+& Bombieri, curves & Alp\"oge (Section \ref{ch:ineqM}) & OpenAI, ERH & Lichtman, $\mathbb F_q[T]$\\
+\midrule
+counted & rational points $N$ & ramp sum $G$ on windows, twisted by $\chi_q,\chi_d$ & $\sum(\log p)/p$ over a union of intervals of logarithmic length $\log q$ & primes in two residue classes\\
+multiplicity & order $r$ of a function & divisibility along a chain of $m$ theta lifts & $m$, a power of an auxiliary prime $q$ & none\\
+not zero & $f\not\equiv0$ on the graph of Frobenius & lattices at the ends of the chain & an increase in rank of a tensor & none\\
+Frobenius & at the points, and $r$th powers in characteristic $p$ & at inert primes of an auxiliary field & $a^p\equiv a\bmod p$, and $b^m\equiv b\bmod q$ & Frobenius eigenvalues on cohomology\\
+upper bound & pole order $rQ+(2g+1)Q$ & Bost's slope inequality & $\log H=(m+A)\log q$ & Deligne's weights\\
+Landau half & Pringsheim, plus coverings & localized Landau on windows & a persistent excess of primes & Lemma \ref{lem:ffpole}\\
+balance & $r=Q^{1/2}$ & $m=x^{1/2}$ & $\varepsilon\le A\log q/m$ & total multiplicity by Betti numbers\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+In the Thorin reading of this book all four count the same kind of object: a window of a measure on the line $u=\log x$ whose Laplace transform is a logarithmic derivative, the Thorin measure's predecessor in the $2\sin^2$ transport of Chapter \ref{ch:thorin}. For OpenAI's count it is $\nu(du)=\sum_n\Lam(n)n^{-1}\delta_{\log n}(du)$, whose transform is $-\frac{\zeta'}\zeta(1+s)$; the prime number theorem says that $\nu$ is asymptotically Lebesgue measure, a renewal theorem, and the comparison
+\[
+\sum_{x<p\le qx}\frac{\log p}p=\log q+o(1)
+\]
+on which the manuscript is built is that statement on a window of length $\log q$. The Landau half then becomes a statement this book has already proved: an off line zero forces an excess of $\nu$ over Lebesgue measure on some window at every scale. The windows have to be smoothed for the expansion over zeros to converge absolutely, and the Riesz mean does this. Let
+\[
+M_1(x)=\sum_{n\le x}\frac{\Lam(n)}n\log\frac xn,\qquad m_1(u)=\frac{u^2}2-\gamma_Eu+c_1,
+\]
+where $-\frac{\zeta'}{\zeta}(1+s)=\frac1s-\gamma_E+c_1s+O(s^2)$, and for $q>1$ put
+\[
+D_q(x)=M_1(qx)-M_1(x)-\big(m_1(\log qx)-m_1(\log x)\big).
+\]
+
+\begin{proposition}[A persistent excess of primes]\label{prop:excess}
+\begin{enumerate}[label=(\roman*)]
+\item For $x\ge1$,
+\[
+D_q(x)=-\sum_\rho\frac{q^{\rho-1}-1}{(\rho-1)^2}\,x^{\rho-1}-\sum_{k\ge1}\frac{q^{-2k-1}-1}{(2k+1)^2}\,x^{-2k-1},
+\]
+and the coefficients $R_\rho=(q^{\rho-1}-1)/(\rho-1)^2$ are nonzero, with $\sum_\rho|R_\rho|<\infty$. Under RH, $D_q(x)\ll_qx^{-1/2}$.
+\item Let $\theta\in[\frac12,1)$ and let $\delta$ be admissible for $\theta$ in Theorem \ref{A:thm:leak}. If $\zeta$ has a zero with real part greater than $\theta$, then for every $C$ and every large $Y$ there is $x\in[Y,Y^{1+\delta}]$ with $D_q(x)>Cx^{\theta-1}$.
+\item Under the same hypothesis, with any $\delta>0$, every such window contains $x$ with $|D_q(x)|>Cx^{\theta-1}$.
+\end{enumerate}
+\end{proposition}
+
+\begin{proof}
+By Mellin inversion, $M_1(x)=\frac1{2\pi i}\int_{(c)}-\frac{\zeta'}\zeta(1+s)\,x^s s^{-2}\,ds$ for $c>0$. Moving the contour left, the triple pole at $s=0$ gives $m_1(\log x)$, the zeros give $-x^{\rho-1}/(\rho-1)^2$, and the trivial zeros give $-x^{-2k-1}/(2k+1)^2$; the integrand decays like $|s|^{-2}\log|s|$ and every series converges absolutely. Subtracting the values at $x$ and $qx$ gives (i). The coefficient $q^{\rho-1}-1$ vanishes only if $(\rho-1)\log q\in2\pi i\Z$, which forces $\operatorname{Re}\rho=1$; and $|R_\rho|\le2/|\rho-1|^2$ is summable. For (ii) and (iii) put $g(u)=-\e^uD_q(\e^u)=\sum_\rho R_\rho\e^{\rho u}+\sum_k\frac{q^{-2k-1}-1}{(2k+1)^2}\e^{-2ku}$, which has the form of Lemma \ref{lem:windowedgeneral} with $R_{\bar\rho}=\overline{R_\rho}$. If $D_q(x)\le Cx^{\theta-1}$ throughout the windows, then $-g(u)\le C\e^{\theta u}$ there, and Lemma \ref{lem:windowedgeneral} applied to $-g$ excludes zeros beyond $\theta$; this is (ii) in contrapositive form. Part (iii) follows in the same way from Lemma \ref{lem:twosided}.
+\end{proof}
+
+A check of (i) with $400$ zeros, sieving to $10^7$: for $q=2$ and $x=10^3,10^4,10^5,10^6$ the window $D_2(x)$ is $3.567$, $0.0958$, $-0.2708$, $-0.1722$ times $10^{-4}$, and the zero sum gives $3.591$, $0.0952$, $-0.2682$, $-0.1720$ times $10^{-4}$; $\sqrt x\,D_2(x)$ stays below $0.02$ in absolute value, and $c_1=0.187545$.
+
+So the first half of the manuscript's strategy, an excess of $(\log p)/p$ on windows of logarithmic length $\log q$ that persists as the windows are moved to larger scales, is in this book's terms the windowed Landau theorem applied to the Mertens measure $\nu$. The excess on one window has size $x^{\beta-1}$ if the offending zero has real part $\beta$, and Proposition \ref{prop:excess} says it cannot be avoided on any window $[Y,Y^{1+\delta}]$. In the inequality $m(\log q+\varepsilon)\le(m+A)\log q$ of the manuscript a single window would therefore need multiplicity $m\gg x^{1-\beta}$, which tends to $x^{1/2}$ as $\beta$ tends to $\frac12$: the same square root as Bombieri's $r=Q^{1/2}$ and as the chain of $x^{1/2}$ theta lifts in Section \ref{ch:ineqM}. The manuscript's multiplicity is a power of the auxiliary prime and its outline gathers the excess over many scales instead; how the two are balanced is in the parts we have not read.
+
+Over $\Z$ the upper bound half has a classical model of its own, the determinant method of Bombieri and Pila for integer points on curves, which Bloom and Lichtman \cite{BloomLichtman} have written out in a few pages. A determinant of monomials evaluated at integer points is an integer, so it is $0$ or at least $1$ in absolute value; for points on a short arc a Taylor expansion makes it smaller than $1$, so it vanishes, and the points lie on an auxiliary curve, whose intersections with the given curve Bézout's theorem counts. The integrality step is the product formula in its simplest form, the same principle that gives OpenAI's bound $\log H=(m+A)\log q$ for a determinant built from multiplicities, and the Taylor step is the analytic size bound. Proposition \ref{prop:hankelheine} shows that the Hankel criterion for exceptional zeros in Section \ref{ch:lfamily} is a determinant method of the same shape, with the atoms $1/\gamma^2$ of the Thorin measure as the points and positivity in place of integrality.
+
+The comparison also places the four arguments with respect to the sign problem of Proposition \ref{A:prop:pring}. Over $\mathbb F_q$ an upper bound alone misses a real eigenvalue larger than $\sqrt q$, and Bombieri needs a covering, which Lemma \ref{lat:lem:classes} reads as latent classes. Over $\Z$ a real zero violates an upper bound, and one sided bounds suffice. Lichtman's argument avoids the issue in a third way: it bounds the absolute value of a difference of two classes, and the pole lemma needs no sign. This is the function field form of Lemma \ref{lem:twosided}, which is why the two sided criteria of this book accept every window and see real zeros.
+
+\begin{problem}
+Express the increase in rank that replaces $f\not\equiv0$ in OpenAI's argument as a positivity statement for a measure, as Section \ref{ch:ineqM} does for the nonnegative coefficients $\Lam(n)(1+\chi_q(n))(1-\chi_d(n))$ of inequality (M). In both arguments Frobenius is used at a fixed auxiliary prime, at $q$ through $b^m\equiv b$ in the one and at the inert primes of $\Q(\sqrt{-q})$ in the other; is the auxiliary prime in each case the place where a Thorin positivity condition is imposed?
+\end{problem}
+
+\section{Level and parity, located}
+
+Table \ref{tab:fftransfer} sets the ingredients of Theorem \ref{thm:sawin} beside their integer counterparts.
+
+\begin{table}[ht]
+\centering\small
+\caption{The proof of Theorem \ref{thm:sawin} and its integer counterparts.}\label{tab:fftransfer}
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{>{\raggedright\arraybackslash}p{0.21\linewidth}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.38\linewidth}}
+\toprule
+ingredient & in $\mathbb F_q[T]$ & over $\Z$\\
+\midrule
+zeros of the base zeta function & none & RH, claimed in 2026\\
+singular series & residue, Proposition \ref{prop:ffresidue}(i) & residue, Proposition \ref{prop:ffresidue}(ii), tail controlled by RH\\
+pole argument & Lemma \ref{lem:ffpole} & Landau's theorem, Chapters \ref{ch:onesided} and \ref{ch:ternary}\\
+level beyond $\frac12$ & Deligne for a variety of dimension $n-m$ & beyond GRH: \eqref{eq:montlevel}, Montgomery's conjecture for $c\le x^{1/2+\eta}$\\
+total multiplicity & Betti numbers, $q^{O(n/\log q)}$ & infinitely many zeros, truncation\\
+parity & Pellet's formula, $\mu=\pm\eta(\operatorname{disc})$ & the sum $L_h$ of Theorem \ref{thm:zsplit}; no analogue of Pellet\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Two rows have no integer counterpart that follows from any statement about zeros of a fixed family of $L$ functions. The first is level of distribution beyond one half. GRH gives $\psi(x;c,a)-\psi(x)/\varphi(c)\ll x^{1/2}\log^2x$, square root cancellation in $x$, and this is useless for $c>x^{1/2}$; what the proof uses is square root cancellation in the length $x/c$ of the progression, the strength of the conjecture usually attributed to Montgomery. In $\mathbb F_q[T]$ that strength comes from the Riemann hypothesis for a higher dimensional variety attached to the whole progression, not from the $L$ functions modulo $C$. The second is parity. Over $\Z$ nothing writes $\mu(n)$ as a character of a quantity attached to $n$, and Bombieri's asymptotic sieve shows that level of distribution alone, even the full Elliott and Halberstam conjecture, does not reach $\Lam$ itself.
+
+Over $\Z$ the first half of Lichtman's argument goes through word for word once the level hypothesis is granted, and what is left is a single sum of $\mu$ over large moduli. This makes the inventory a theorem.
+
+\begin{theorem}[The divisor switch over $\Z$]\label{thm:zsplit}
+Let $0<\eta<\frac12$ and suppose that for every $\varepsilon>0$
+\begin{equation}\label{eq:montlevel}
+\psi(x;c,a)=\frac x{\varphi(c)}+O_\varepsilon\Big(\Big(\frac xc\Big)^{1/2}x^\varepsilon\Big),
+\end{equation}
+uniformly for $(a,c)=1$ and $c\le x^{1/2+\eta}$.
+Fix $h\ne0$, let $y=x^{1/2+\eta}$ and
+\[
+L_h(x)=\sum_{y<c\le x}\mu(c)\log c\sum_{m\le x/c}\Lam(cm+h).
+\]
+Then
+\[
+\sum_{n\le x}\Lam(n)\Lam(n+h)=\fS(h)\,x-L_h(x)+O_\varepsilon\big(x^{3/4+\eta/2+\varepsilon}\big).
+\]
+In particular the Hardy and Littlewood asymptotic for $\Lam(n)\Lam(n+h)$ with a power saving holds if and only if $L_h(x)\ll x^{1-\delta}$ for some $\delta>0$. The same holds for $\sum_{n<N}\Lam(n)\Lam(N-n)$ with $\fS(N)N$ and the moduli $c$ applied to $N-cm$.
+\end{theorem}
+
+\begin{proof}
+With $c=1$, \eqref{eq:montlevel} is $\psi(x)=x+O(x^{1/2+\varepsilon})$, which is RH. Write $\Lam(n)=-\sum_{c\mid n}\mu(c)\log c$ and $n=cm$:
+\[
+\sum_{n\le x}\Lam(n)\Lam(n+h)=-\sum_{c\le y}\mu(c)\log c\sum_{m\le x/c}\Lam(cm+h)-L_h(x).
+\]
+For $c\le y$ with $(c,h)>1$ and $\mu(c)\ne0$, a prime $p$ dividing $c$ and $h$ divides $cm+h$, so $\Lam(cm+h)\ne0$ only for powers of the primes dividing $h$; there are $O(\log x)$ such $m$, and these $c$ contribute $O(y\log^3x)$. For $(c,h)=1$ the inner sum is $\psi(x;c,h)$ up to $O(\log x)$ from the two ends of the range, so by \eqref{eq:montlevel} it is $x/\varphi(c)+O((x/c)^{1/2}x^\varepsilon)$. Summed over $c\le y$ with the weight $\log c$, the errors give $O(x^{1/2+\varepsilon}y^{1/2})=O(x^{3/4+\eta/2+\varepsilon})$, and the main terms give $x\sum_{c\le y}a_c$ with $a_c=-\mu(c)\log c/\varphi(c)$ for $(c,h)=1$. The Dirichlet series of $a_c$ is $A_h'(s)$, with $A_h=H_h/\zeta(1+s)$ as in Proposition \ref{prop:ffresidue}(ii). Under RH, $H_h$ is holomorphic and bounded in $\operatorname{Re}s\ge-\frac12+\varepsilon$, and $1/\zeta(1+s)$ and its derivative are $O(|t|^\varepsilon)$ there for $|t|\ge1$ \cite[Chapter 14]{Titchmarsh}. Perron's formula, with the contour moved to $\operatorname{Re}s=-\frac12+\varepsilon$ past the simple pole of $A_h'(s)y^s/s$ at $s=0$, gives $\sum_{c\le y}a_c=A_h'(0)+O(y^{-1/2+\varepsilon})=\fS(h)+O(y^{-1/2+\varepsilon})$, and $xy^{-1/2+\varepsilon}=x^{3/4-\eta/2+\varepsilon}$. Since $\eta<\frac12$, $y\log^3x$ is also within the error. For the Goldbach sum the same steps apply to the progressions $N-cm\equiv N\bmod c$.
+\end{proof}
+
+Hypothesis \eqref{eq:montlevel} is Montgomery's conjecture restricted to moduli slightly beyond $x^{1/2}$, and Lichtman's first proposition is its $\mathbb F_q[T]$ form, with $q^{O(n/\log q)}$ in place of $x^\varepsilon$. The sum $L_h$ is where parity lives: sieve axioms cannot bound it, by Selberg's parity examples, and in $\mathbb F_q[T]$ it is bounded by Pellet's formula, which is Lichtman's second proposition. Table \ref{tab:zsplit} computes the two halves for $h=2$. From $x=10^6$ on the short part is within a few percent of $\fS(2)x$ for every $\eta$, and the long part is a few percent of $x$ with either sign: given \eqref{eq:montlevel}, the twin prime conjecture is the statement that $L_2(x)=o(x)$, and that is the statement nobody has proved.
+
+\begin{table}[ht]
+\centering\small
+\caption{The divisor switch for $h=2$: $S=\sum_{n\le x}\Lam(n)\Lam(n+2)$, the short part over $c\le x^{1/2+\eta}$ and the long part $-L_2(x)$, all divided by $x$; $\fS(2)=2C_2=1.32032$.}\label{tab:zsplit}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rccccccc}
+\toprule
+& & \multicolumn{2}{c}{$\eta=0$} & \multicolumn{2}{c}{$\eta=0.05$} & \multicolumn{2}{c}{$\eta=0.1$}\\
+\cmidrule(lr){3-4}\cmidrule(lr){5-6}\cmidrule(lr){7-8}
+$x$ & $S/x$ & short & long & short & long & short & long\\
+\midrule
+$10^5$ & $1.3152$ & $1.4644$ & $-0.1492$ & $1.3796$ & $-0.0644$ & $1.3610$ & $-0.0458$\\
+$10^6$ & $1.3128$ & $1.3367$ & $-0.0239$ & $1.2781$ & $0.0347$ & $1.3297$ & $-0.0168$\\
+$10^7$ & $1.3272$ & $1.2946$ & $0.0326$ & $1.3555$ & $-0.0283$ & $1.3351$ & $-0.0079$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+So the model confirms the thesis of this chapter and sharpens it. The case $q=2$ shows that RH and square root cancellation on every minor arc are not enough by themselves. The case of large odd $q$ shows what is enough: level beyond one half in the strong form above, and a mechanism that breaks parity. Both are statements about families, and neither is a statement about where the zeros of an $L$ function lie.
+
+\section{The asymptotic in small fields}\label{sec:ffsmall}
+
+Theorem \ref{thm:sawin} needs $q>(600\e p)^2$, about $2.4\cdot10^7$ for $p=3$, but the asymptotic is visible in small fields. Table \ref{tab:fqtwin} gives the ratios of the twin prime and Goldbach counts to $\fS_q\,q^n$ for $q=3,5,7$, computed over all monic polynomials of degree $n$ by a sieve on products of irreducibles.
+
+\begin{table}[ht]
+\centering\small
+\caption{Twin prime and Goldbach counts in $\mathbb F_q[T]$ divided by $\fS_q\,q^n$: shifts $h=1$ and $h=T$, and $N=2T^n+1$, so that $N-F$ is monic, with $\fS_q(N)$ computed from the factorisation of $N$. $\fS_3(1)=0.39610$, $\fS_5(1)=0.70954$, $\fS_7(1)=0.81271$.}\label{tab:fqtwin}
+\begin{tabular}{rrccc}
+\toprule
+$q$ & $n$ & $h=1$ & $h=T$ & $N=2T^n+1$\\
+\midrule
+$3$ & $8$ & $1.034$ & $0.985$ & $1.015$\\
+$3$ & $9$ & $1.092$ & $0.990$ & $1.092$\\
+$3$ & $10$ & $0.962$ & $0.994$ & $1.061$\\
+$3$ & $11$ & $1.009$ & $1.014$ & $0.992$\\
+$3$ & $12$ & $1.040$ & $1.012$ & $0.976$\\
+$5$ & $5$ & $1.107$ & $1.089$ & $1.152$\\
+$5$ & $6$ & $0.909$ & $1.000$ & $1.155$\\
+$5$ & $7$ & $1.008$ & $1.008$ & $1.008$\\
+$7$ & $4$ & $0.976$ & $1.076$ & $0.924$\\
+$7$ & $5$ & $1.025$ & $1.002$ & $1.001$\\
+$7$ & $6$ & $0.965$ & $1.005$ & $1.019$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The ratios are within sixteen percent of $1$ from degree $5$ on, and within ten percent from degree $7$ on, and the fluctuations are of the order $n\,q^{-n/2}$, the size a random model predicts and the size Table \ref{tab:ff} found for $q=2$. Nothing in the table distinguishes the regime of the theorem from the regime where the problem is open: the hypothesis on $q$ enters through the bounds of the proof, the Betti number bound and the conductor bound for short character sums, and the table shows no trace of it.
+
+\begin{problem}
+Prove Theorem \ref{thm:sawin} for small odd $q$, say $q=3$. The constant $600\e p$ enters through the Betti bound $n\,2^{D+5n+2}$ for the total multiplicity in Lemma \ref{lem:ffpole} and through the conductor bound for short character sums; a sharper count of the eigenvalues that survive the comparison of two residue classes would lower it.
+\end{problem}
+
+\begin{problem}
+Find an integer analogue of the comparison of two residue classes: a bound for $\psi(x;c,a)-\psi(x;c,b)$ of size $(x/c)^{1/2}x^\varepsilon$ for $c$ slightly larger than $x^{1/2}$, from a hypothesis on a family attached to the whole progression rather than on the $L$ functions modulo $c$. By Lemma \ref{lem:ffpole} the question is what replaces the variety of dimension $n-m$.
+\end{problem}
+
+\section{What the model shows}\label{sec:ffshows}
+
+In $\mathbb F_2[t]$ every hypothesis about zeros that one could wish for is true. RH holds for $\zeta_{\mathcal A}$ trivially and for every Dirichlet $L$ function by Weil, the major arcs are evaluated to within square root error by Proposition \ref{prop:ffmajor}, and at degree $23$ the minor arcs show square root cancellation numerically, with constant $0.60$. The binary count is then predicted to within two percent by the major arcs alone, and every admissible polynomial of degree $4$ to $23$ is a sum of two primes, and at degree $23$ every $r(f)$ is at least $0.99\,E(f)$. And still the binary problem is open, because the only way from pointwise minor arc bounds to the representation number passes through $\sum_u|\hat B(u)|$, which loses a factor that grows like a power of $n=\log_2|f|$ ($9.0$ at $n=23$), the analogue of the loss of a power of $\log N$ over $\Z$. The model isolates the minor arc barrier of Chapter \ref{ch:zeros} from every other difficulty: zeros are fully controlled, and they are not enough. Sections \ref{sec:ffsawin} to \ref{sec:ffsmall} show, for large odd $q$, what is enough: level of distribution beyond one half in the strong form, from Deligne's theorem for higher dimensional varieties, and a parity breaking formula for $\mu$.
 
 \begin{problem}
 Prove that every admissible $f\in\mathbb F_2[t]$ of large degree is the sum of two primes, or show that the circle method with any fixed set of major arcs cannot prove it. A natural first step is a mean square statement: $\sum_f|r(f)-r_k(f)|^2$ is controlled by $\sum_{u\in\fm}\hat A(u)^2\hat B(u)^2$, and an exceptional set bound follows; the barrier is the passage from mean square to every $f$.
@@ -7447,8 +7711,8 @@ The list is as important as the table.
 \item Binary Goldbach, and any $K<5$. GRH gives the minor arc exponent $\frac34$, and Section \ref{ch:lindensity} shows that under GRH with random phases the zeros place the full Parseval mass on the minor arcs.
 \item The exceptional set below $X^{1/2}$, and the fourth moment below $X^{5/2}$ (Section \ref{sec:hbdensity}).
 \item Everything that needs more than the location of zeros: the exact constants in the mean square law of Chapter \ref{ch:variance} need simple zeros (without them Theorem \ref{thm:multiplicity} gives an inequality), the Goldbach race of Chapter \ref{ch:progressions} needs linear independence of ordinates, and the improvement of the least prime beyond $(\varphi(q)\log q)^2$ needs pair correlation for the family.
-\item Problems outside Dirichlet $L$ functions: Artin's primitive root conjecture, explicit Chebotarev bounds for nonabelian fields, and the Thorin positivity criterion at a level, which fails for some characters although their zeros are on the line (Chapter \ref{v:ch:lggrh}).
-\item The parity barrier, which no statement about zeros touches.
+\item Problems outside Dirichlet $L$ functions: Artin's primitive root conjecture, explicit Chebotarev bounds for nonabelian fields, and the Thorin positivity criterion at a level, which fails for some characters although their zeros are on the line (Chapter \ref{v:ch:lggrh}). The first two follow from the Riemann hypothesis for Dedekind zeta functions, Artin's conjecture by Hooley's theorem \cite{Hooley}, and that hypothesis is the subject of OpenAI's December 2026 manuscript \cite{OpenAIERH}; if it holds up they leave this list.
+\item The parity barrier, which no statement about zeros touches. Over $\mathbb F_q[T]$, where RH is a theorem, binary Goldbach needed in addition level of distribution beyond $\frac12$ and a formula that breaks parity (Section \ref{sec:ffsawin}).
 \end{enumerate}
 After GRH the zero side of Linnik's problems is finished. What remains is cancellation among zeros on the line, the constants of the sieve, and parity.
 
@@ -8404,6 +8668,10 @@ Several of the open problems of earlier chapters are settled or reduced. We list
 
 \paragraph{Two sided windows, complex characters and exceptional zeros.} Lemma \ref{lem:twosided} is the windowed Landau theorem for two sided bounds. It needs no verified height for the zeros, accepts windows $[Y,Y^{1+\delta}]$ with every $\delta>0$, allows complex coefficients, and sees real zeros. It gives the windowed criterion for complex characters through $F_{\chi,\bar\chi}=|\tilde\psi_\chi|^2$ (Proposition \ref{prop:complexchar}), and for the sharp twisted count: if $|M_\chi(x)|\le Cx^{1+\theta}$ on sparse windows with $\delta>\frac{1-\theta}{2+\theta}$, then $L(s,\chi)$ has no zeros in $\operatorname{Re}s>\theta$, real or complex (Theorem \ref{thm:twistwindow}). An exceptional zero would therefore be heard in the Goldbach race between residue classes in every long window.
 
+\paragraph{Goldbach where RH is a theorem.} Chapter \ref{ch:ff} now reads the theorem of Sawin and Shusterman, in Lichtman's short proof, as an inventory of what binary Goldbach needs beyond RH: the singular series as a residue (Proposition \ref{prop:ffresidue}, with its integer form $A_h(s)=H_h(s)/\zeta(1+s)$), a pole argument that is Landau's theorem (Lemma \ref{lem:ffpole}), level of distribution beyond $\frac12$ from Deligne's theorem for a variety attached to the whole progression, and a parity breaking formula for $\mu$. Theorem \ref{thm:zsplit} proves the integer form of this inventory: given Montgomery's conjecture for moduli up to $x^{1/2+\eta}$, the twin prime and Goldbach asymptotics with a power saving are equivalent to a power saving for a single sum $L_h(x)$ of $\mu$ over moduli beyond $x^{1/2+\eta}$. Section \ref{sec:fourstepanov} compares four arguments of Stepanov type, including OpenAI's December 2026 manuscript, and Proposition \ref{prop:excess} gives the persistent excess of primes on Mertens windows that such an argument needs as a case of the windowed Landau theorem.
+
+\paragraph{The Hankel criterion as a determinant method.} Proposition \ref{prop:hankelheine} writes the Hankel determinants of the exceptional zero criterion as sums of squared Vandermonde determinants of the atoms $1/\gamma^2$, weighted by $a^3$, which is the Bombieri and Pila determinant method with zeros for integer points and positivity for integrality. Without a real zero, and with the nonreal zeros on the line, every minor is at least an explicit product over the lowest ordinates, which suggests, heuristically, that the number of digits needed to certify positivity is of order $(\log q)^2\log\log q$.
+
 \paragraph{Three or four primes.} The Schnirelmann problem of Chapter \ref{ch:waring} was misstated: three primes for every even $n$ is binary Goldbach for $n-2$, by parity. Proposition \ref{prop:S0four} reduces $S_0\le4$ to an explicit exceptional set bound $E(X)<\pi(X)-3$ above $4\cdot10^{18}$, independently of the ternary circle method.
 
 \paragraph{The Romanoff constant.} The mean $\bar f$ of the singular series over the shifts $2^k(2^d-1)$, which enters Romanoff's density bound and Linnik's mean value, is $1.936677\pm0.000003$, computed by grouping primes by the order of $2$ (Section \ref{ch:romanoff}). The limit of the Cauchy and Schwarz density bound is $0.307675$, approached as $0.30767+0.770/\log_2X$.
@@ -8589,7 +8857,7 @@ Weil's theorem for curves and Deligne's for varieties are statements about the e
 
 \paragraph{When one summand is algebraic} Linnik's $n=p+x^2+y^2$ (Section \ref{ch:dispersion}) has a summand with divisor structure, and the dispersion method uses it; Kloosterman technology controls the relatives of that problem. For $n=p+q$ there is no algebraic summand, and the level of distribution, however far it is pushed, does not break parity.
 
-\paragraph{When the field grows} Over $\mathbb F_q[t]$ the prime polynomial theorem has error $q^{n/2}$ against a main term $q^n$, and Weil's bound gives square root cancellation for all character sums. If the degree $n$ is fixed and $q\to\infty$, the error terms are small pointwise, and Bender and Pollack \cite{BenderPollack} prove the binary Goldbach asymptotic in this regime. We computed every monic $f$ of degree $3$ and $4$ over $\mathbb F_q$ for the odd primes $q\le23$ (Table \ref{tab:largeq} lists a subset), counting $f=P+Q$ with $P$ a monic prime of degree $n$ and $Q$ a unit times a monic prime of lower degree, against the naive expectation $E=I_nJ/q^n$ (Table \ref{tab:largeq}).
+\paragraph{When the field grows} Over $\mathbb F_q[t]$ the prime polynomial theorem has error $q^{n/2}$ against a main term $q^n$, and Weil's bound gives square root cancellation for all character sums. If the degree $n$ is fixed and $q\to\infty$, the error terms are small pointwise, and Bender and Pollack \cite{BenderPollack} prove the binary Goldbach asymptotic in this regime. For fixed odd $q$, large in terms of its characteristic, and $n\to\infty$, the asymptotic is the theorem of Sawin and Shusterman discussed in Section \ref{sec:ffsawin}. We computed every monic $f$ of degree $3$ and $4$ over $\mathbb F_q$ for the odd primes $q\le23$ (Table \ref{tab:largeq} lists a subset), counting $f=P+Q$ with $P$ a monic prime of degree $n$ and $Q$ a unit times a monic prime of lower degree, against the naive expectation $E=I_nJ/q^n$ (Table \ref{tab:largeq}).
 
 \begin{table}[ht]
 \centering\small
@@ -8900,7 +9168,7 @@ Selberg \cite{Selberg} explained the parity barrier, and Chen \cite{Chen} proved
 
 \section{Function fields}
 
-Bender and Pollack \cite{BenderPollack} and Bender \cite{Bender} prove the binary Goldbach problem over $\mathbb F_q[t]$ for large $q$, the regime that Chapter \ref{ch:paths} computes. The Berlekamp and Massey algorithm \cite{Massey} identifies the major arcs over $\mathbb F_2[t]$ in Chapter \ref{ch:ff}.
+Bender and Pollack \cite{BenderPollack} and Bender \cite{Bender} prove the binary Goldbach problem over $\mathbb F_q[t]$ for large $q$, the regime that Chapter \ref{ch:paths} computes. The Berlekamp and Massey algorithm \cite{Massey} identifies the major arcs over $\mathbb F_2[t]$ in Chapter \ref{ch:ff}. Sawin and Shusterman \cite{SawinShusterman} prove the twin prime and binary Goldbach asymptotics for fixed odd $q$ that is large in terms of its characteristic, and Lichtman's unrefereed preprint \cite{LichtmanFqT} gives a six page proof of the twin prime case from Deligne's theorem; Chapter \ref{ch:ff} reads it as an inventory of what Goldbach needs beyond RH, and compares it with OpenAI's claimed proof of the extended Riemann hypothesis \cite{OpenAIERH}.
 
 \section{Thorin measures and generalised gamma convolutions}
 
@@ -8921,9 +9189,9 @@ Alp\"oge's announcement \cite{AlpogePage} and Rubinstein's working draft \cite{R
 \section{Chronology}\label{app:chronology}
 
 \begin{center}
-\begin{tikzpicture}[x=1cm,y=-0.62cm,font=\scriptsize]
+\begin{tikzpicture}[x=1cm,y=-0.585cm,font=\scriptsize]
 \def\ev#1#2#3#4{\node[circle,fill=#3,inner sep=2.2pt] at (0,#1) {}; \node[anchor=east,text=navy,font=\scriptsize\bfseries] at (-0.25,#1) {#2}; \node[anchor=west,text width=8.3cm,align=left] at (0.3,#1) {#4};}
-\draw[very thick,navy!60] (0,0) -- (0,26.4);
+\draw[very thick,navy!60] (0,0) -- (0,28.8);
 \ev{0.0}{1742}{gold}{Goldbach writes to Euler: every even number is a sum of two primes}
 \ev{1.2}{1909}{bookblue}{Hilbert: every number is a sum of $g(k)$ $k$th powers}
 \ev{2.4}{1923}{bookblue}{Hardy and Littlewood: the circle method and the singular series}
@@ -8945,8 +9213,10 @@ Alp\"oge's announcement \cite{AlpogePage} and Rubinstein's working draft \cite{R
 \ev{21.6}{2013}{gold}{Helfgott: ternary Goldbach for every odd number above $5$}
 \ev{22.8}{2014}{gold}{Oliveira e Silva, Herzog and Pardi: binary Goldbach verified to $4\cdot10^{18}$}
 \ev{24.0}{2020}{rust}{Pintz and Ruzsa: $K=8$ unconditionally}
-\ev{25.2}{2026}{plum}{Li and Liu (preprint): $K=6$, and $K=5$ under GRH; Zhao (preprint): $E(X)=O(X^{7/10})$; Naslund (preprint, computer assisted): $\ell\le3.99$}
-\ev{26.4}{2026}{plum}{November: a proof of GRH for Dirichlet $L$ functions is announced, with a Lean development}
+\ev{25.2}{2022}{bookblue}{Sawin and Shusterman: twin primes and binary Goldbach in $\mathbb F_q[T]$ for odd $q$ large in terms of $p$}
+\ev{26.4}{2026}{plum}{Li and Liu (preprint): $K=6$, and $K=5$ under GRH; Zhao (preprint): $E(X)=O(X^{7/10})$; Naslund (preprint, computer assisted): $\ell\le3.99$}
+\ev{27.6}{2026}{plum}{November: a proof of GRH for Dirichlet $L$ functions is announced, with a Lean development}
+\ev{28.8}{2026}{plum}{December: OpenAI posts a claimed proof of the extended Riemann hypothesis; Lichtman (preprint) gives a six page proof of the Sawin and Shusterman theorem}
 \end{tikzpicture}
 \end{center}
 
@@ -9212,6 +9482,33 @@ Show that $K=5$ follows from Theorem \ref{thm:A} for cyclotomic fields alone, th
 \bibitem{AGKPR} C.~Aistleitner, N.~Gantert, Z.~Kabluchko, J.~Prochno and K.~Ramanan. Large deviation principles for lacunary sums. \emph{Trans.\ Amer.\ Math.\ Soc.} 376 (2023), 507 to 553.
 
 \bibitem{FJP} L.~Fr\"uhwirth, M.~Juhos and J.~Prochno. The large deviation behavior of lacunary sums. \emph{Monatsh.\ Math.} 199 (2022), 113 to 133.
+
+% verified: CrossRef 10.4007/annals.2022.196.2.1 2026-12-14
+\bibitem{SawinShusterman} W.~Sawin and M.~Shusterman. On the Chowla and twin primes conjectures over $\mathbb F_q[T]$. \emph{Ann.\ of Math.} 196 (2022), 457 to 506.
+
+% verified: arXiv 2512.24080 2026-12-14
+\bibitem{SawinShustermanShort} W.~Sawin and M.~Shusterman. Short sums of trace functions over function fields and their applications. arXiv:2512.24080, 2025.
+
+\bibitem{LichtmanFqT} J.~D.~Lichtman. A short proof of the twin prime and Goldbach conjectures over $\mathbb F_q[T]$. Preprint, \url{github.com/primitiveprime/TwinGoldFqt}, 12 December 2026.
+
+% verified: arXiv 2611.18825 2026-12-14
+\bibitem{GouWangXu} H.~Gou, V.~Y.~Wang and M.~W.~Xu. Landau's problems through ratios of $L$ functions. arXiv:2611.18825, 2026.
+
+% verified: CrossRef 10.1007/bf02684780 2026-12-14
+\bibitem{DeligneWeilII} P.~Deligne. La conjecture de Weil II. \emph{Publ.\ Math.\ IH\'ES} 52 (1980), 137 to 252.
+
+\bibitem{OpenAIERH} OpenAI. The extended Riemann hypothesis for Dedekind zeta functions. Manuscript, \url{github.com/openai/math}, 11 December 2026.
+
+% verified: CrossRef 10.1515/crll.1967.225.209 2026-12-14
+\bibitem{Hooley} C.~Hooley. On Artin's conjecture. \emph{J.\ Reine Angew.\ Math.} 225 (1967), 209 to 220.
+
+\bibitem{Titchmarsh} E.~C.~Titchmarsh. \emph{The Theory of the Riemann Zeta Function}. Second edition, revised by D.~R.~Heath Brown. Oxford, 1986.
+
+% verified: CrossRef 10.1215/s0012-7094-89-05915-2 2026-12-14
+\bibitem{BombieriPila} E.~Bombieri and J.~Pila. The number of integral points on arcs and ovals. \emph{Duke Math.\ J.} 59 (1989), 337 to 357.
+
+% verified: arXiv 2312.12890 2026-12-14
+\bibitem{BloomLichtman} T.~F.~Bloom and J.~D.~Lichtman. The Bombieri and Pila determinant method. arXiv:2312.12890, 2023.
 
 \end{thebibliography}
 \end{document}

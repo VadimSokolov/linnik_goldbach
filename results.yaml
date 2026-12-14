@@ -1036,3 +1036,32 @@
   highlight: false
   summary: One sided bounds for the averaged count of k fold prime sums with exponent k - 1 + theta are equivalent to a zero free half plane Re s > theta for the Riemann zeta function.
   statement: 'Let k \ge 2 and 1/2 \le \theta < 1, let r_k(n) = \sum_{m_1 + \cdots + m_k = n} \Lambda(m_1) \cdots \Lambda(m_k) and G_k(x) = \sum_{n \le x} r_k(n). The following are equivalent: (i) \zeta(s) \ne 0 for \Re s > \theta; (ii) G_k(x) \le x^k/k! + C_\varepsilon x^{k - 1 + \theta + \varepsilon} for every \varepsilon > 0 and x \ge 1; (iii) G_k(x) \ge x^k/k! - C_\varepsilon x^{k - 1 + \theta + \varepsilon} for every \varepsilon > 0 and x \ge 1.'
+- id: heine_form_hankel_criterion
+  name: Heine form of the Hankel criterion for the Thorin measure of an L function
+  label: prop:hankelheine
+  chapter: "10"
+  origin: book
+  status: proved
+  highlight: false
+  summary: The determinant of the shifted Hankel matrix of the moments of the Thorin measure of a Dirichlet L function is a sum over sets of atoms of squared Vandermonde determinants, so it is bounded below by the product over the lowest ordinates when GRH holds for the character and there is no real zero.
+  statement: 'Let \chi be a Dirichlet character, \mu the Thorin measure of L(s,\chi) with distinct atoms a_1 > a_2 > \cdots of masses m_k \ge 1 (the positive atoms are 1/\gamma^2 for the distinct ordinates \gamma > 0 in increasing order, and a real zero in (1/2,1) adds an atom -1/\delta^2), and H_n'' = (\sigma_{i+j+3})_{0 \le i,j \le n} the Hankel matrix of the moments \sigma_k of \mu used in the Hankel criterion. (i) For every n \ge 0, \det H_n'' = \sum_{k_0 < k_1 < \cdots < k_n} \prod_{r=0}^n m_{k_r} a_{k_r}^3 \prod_{0 \le r < s \le n} (a_{k_r} - a_{k_s})^2, the sum over all sets of n+1 distinct atoms, and the series converges absolutely. (ii) If the nonreal zeros of L(s,\chi) lie on the critical line and L(s,\chi) has no real zero in (1/2,1), then every term is nonnegative and \det H_{m-1}'' \ge \prod_{k=1}^m a_k^3 \prod_{1 \le i < j \le m} (a_i - a_j)^2 > 0 for m \ge 1, where a_k = \gamma_k^{-2} for the m lowest distinct ordinates.'
+- id: persistent_excess_of_primes_on_windows
+  name: A persistent excess of primes on windows if zeta has an off line zero
+  label: prop:excess
+  chapter: "16"
+  origin: book
+  status: proved
+  highlight: false
+  summary: The Riesz mean of the primes over a window of logarithmic length log q has an explicit expansion over the zeros of zeta, and a zero to the right of the line Re s = theta forces an excess of size larger than x to the theta minus 1 on windows at every scale.
+  statement: 'Let M_1(x) = \sum_{n \le x} (\Lambda(n)/n) \log(x/n), let m_1(u) = u^2/2 - \gamma_E u + c_1 where -\zeta''(1+s)/\zeta(1+s) = 1/s - \gamma_E + c_1 s + O(s^2), and for q > 1 let D_q(x) = M_1(qx) - M_1(x) - (m_1(\log qx) - m_1(\log x)). (i) For x \ge 1, D_q(x) = -\sum_\rho \frac{q^{\rho-1}-1}{(\rho-1)^2} x^{\rho-1} - \sum_{k \ge 1} \frac{q^{-2k-1}-1}{(2k+1)^2} x^{-2k-1}, the coefficients R_\rho = (q^{\rho-1}-1)/(\rho-1)^2 are nonzero and \sum_\rho |R_\rho| < \infty; under RH, D_q(x) \ll_q x^{-1/2}. (ii) Let \theta \in [1/2,1) and let \delta > 0 be admissible for \theta in the book''s leakage control theorem for windows. If \zeta has a zero with real part greater than \theta, then for every C and every large Y there is x in [Y, Y^{1+\delta}] with D_q(x) > C x^{\theta-1}. (iii) Under the same hypothesis, for any \delta > 0 every such window [Y, Y^{1+\delta}] contains x with |D_q(x)| > C x^{\theta-1}.'
+- id: divisor_switch_over_integers
+  name: The divisor switch over the integers reduces the Hardy and Littlewood asymptotic to a sum of the Moebius function over large moduli
+  label: thm:zsplit
+  chapter: "16"
+  origin: book
+  status: conditional
+  highlight: false
+  summary: Granted square root cancellation in the length of the progression for moduli slightly beyond the square root of x, the prime pair asymptotic with a power saving holds if and only if one long sum of the Moebius function over moduli between x to the 1/2 plus eta and x is small, which is where the parity barrier sits.
+  conditions:
+  - square root cancellation in the length of the progression for primes in arithmetic progressions to moduli up to x^{1/2+eta}, a form of Montgomery's conjecture that contains the Riemann hypothesis
+  statement: 'Let 0 < \eta < 1/2 and suppose that for every \varepsilon > 0, \psi(x;c,a) = x/\varphi(c) + O_\varepsilon((x/c)^{1/2} x^\varepsilon), uniformly for (a,c)=1 and c \le x^{1/2+\eta}. Fix h \ne 0, let y = x^{1/2+\eta} and L_h(x) = \sum_{y < c \le x} \mu(c) \log c \sum_{m \le x/c} \Lambda(cm+h). Then \sum_{n \le x} \Lambda(n)\Lambda(n+h) = \mathfrak S(h) x - L_h(x) + O_\varepsilon(x^{3/4+\eta/2+\varepsilon}), where \mathfrak S(h) is the Hardy and Littlewood singular series. In particular the asymptotic for \Lambda(n)\Lambda(n+h) with a power saving holds if and only if L_h(x) \ll x^{1-\delta} for some \delta > 0. The same holds for \sum_{n<N} \Lambda(n)\Lambda(N - n) with \mathfrak S(N) N and the moduli c applied to N - cm.'
